@@ -1,0 +1,489 @@
+{
+    "examData": [
+        {
+            "id": "1",
+            "question": "Ai có thể không có quyền định đoạt tài sản riêng của con dưới 15 tuổi?",
+            "options": [
+                "A. Người được chỉ định quản lý tài sản của con trong văn bản tặng cho hoặc di chúc.",
+                "B. Cha mẹ.",
+                "C. Người được cha mẹ uỷ quyền quản lý.",
+                "D. Cha mẹ đang quản lý tài sản của con dưới 15 tuổi thì được quyền định đoạt tài sản đó."
+            ]
+        },
+        {
+            "id": "2",
+            "question": "Lựa chọn những đáp án mà anh chị cho rằng phù hợp quy định của pháp luật?",
+            "options": [
+                "A. Việc uỷ quyền của cha mẹ đang quản lý tài sản của con dưới 15 tuổi cho người khác định đoạt tài sản đó là không phù hợp quy định của pháp luật.",
+                "B. Trong Hợp đồng tặng cho nhà ở, nếu các bên thoả thuận: “Bên được tặng cho chỉ được ở, không được bán, tặng cho người khác” thì thoả thuận này chỉ được coi là phù hợp quy định của pháp luật khi bên được tặng không nộp hồ sơ đề nghị cấp giấy chứng nhận.",
+                "C. Trong hợp đồng mua bán nhà ở giữa cá nhân và cá nhân, thời điểm chuyển quyền sở hữu là thời điểm bên mua nhận bàn giao nhà hoặc trả đủ tiền cho bên bán.",
+                "D. Trường hợp một bên trong hợp đồng giao cho bên kia một khoản tiền mà các bên không xác định rõ là tiền đặt cọc hoặc tiền trả trước thì số tiền này được coi là tiền trả trước nếu các bên có thoả thuận."
+            ]
+        },
+        {
+            "id": "3",
+            "question": "Phát biểu nào sau đây phù hợp quy định của pháp luật? Hãy lựa chọn đáp án/những đáp án theo suy nghĩ của anh chị?",
+            "options": [
+                "A. Người có nghĩa vụ được bảo đảm có thể đồng thời hoặc không đồng thời là bên bảo đảm.",
+                "B. Bà B được A nhờ mang thai hộ, biết rằng B lập đơn của cô ruột, B chưa có chồng nhưng đã sinh con và bảo đảm các điều kiện khác theo quy định nên B sẽ là người mang thai hộ khi Văn bản thoả thuận mang thai hộ của họ tuân thủ quy định của pháp luật.",
+                "C. Khi một nghĩa vụ được bảo đảm thực hiện bằng nhiều tài sản thì việc lựa chọn loại tài sản nào được dùng để bảo đảm thực hiện toàn bộ nghĩa vụ chỉ áp dụng trong trường hợp bên bảo đảm và bên nhận bảo đảm có thoả thuận.",
+                "D. Tài sản bán trong hợp đồng mua bán tài sản có bảo lưu quyền sở hữu là tài sản được dùng để bảo đảm thực hiện nghĩa vụ."
+            ]
+        },
+        {
+            "id": "4",
+            "question": "Theo quy định của Luật công chứng, công chứng viên không được công chứng giao dịch trong trường hợp nào sau đây?",
+            "options": [
+                "A. Anh rể.",
+                "B. Em dâu.",
+                "C. Người mà con trai của mình gọi bằng ông.",
+                "D. Người cháu gái thứ hai - con của con trai thứ ba đồng thời là con út - gọi bằng cô ruột."
+            ]
+        },
+        {
+            "id": "5",
+            "question": "Hình thức nào sau đây là không được phép đối với công chứng viên?",
+            "options": [
+                "A. Đầu tư toàn bộ hoặc góp vốn với công chứng viên khác.",
+                "B. Góp vốn, nhận góp vốn, hợp tác với tổ chức, cá nhân không phải là công chứng viên.",
+                "C. Đầu tư để thành lập hoặc mua Văn phòng công chứng.",
+                "D. Tất cả đều được phép."
+            ]
+        },
+        {
+            "id": "6",
+            "question": "Giá dịch vụ theo yêu cầu liên quan đến việc công chứng áp dụng đối với hoạt động nào sau đây của tổ chức hành nghề công chứng?",
+            "options": [
+                "A. Lưu giữ di chúc.",
+                "B. Cấp bản sao văn bản công chứng.",
+                "C. Đánh máy Hợp đồng chuyển nhượng quyền sử dụng đất.",
+                "D. Xác minh phục vụ yêu cầu công chứng."
+            ]
+        },
+        {
+            "id": "7",
+            "question": "Ngày 18/3/2021, bà Lý Liên Anh lập di chúc tại VPCC Thành An. Ngày 18/4/2025, bà Liên Anh chết. Theo quy định hiện hành, ai là người được quyền yêu cầu cấp bản sao Di chúc?",
+            "options": [
+                "A. Đạt – Cháu ngoại của bà Liên Anh.",
+                "B. Tuấn, Hằng, con ruột của bà Liên Anh.",
+                "C. Công ty Cao Su mâm Non Đạt Nghĩa.",
+                "D. Có thể không phải là ai trong số những người trên."
+            ]
+        },
+        {
+            "id": "8",
+            "question": "Theo di chúc, bà Liên Anh để lại 80% di sản của mình cho Đạt (13 tuổi) – cháu ngoại. Ngày 25/4/2026, Đạt cùng với một số người tìm đến VPCC Thành An để yêu cầu phân chia di sản thừa kế theo di chúc. Hỏi, để Đạt (13 tuổi) được nhận di sản do bà ngoại để lại trong trường hợp trên thì ai sẽ là người tham gia trong văn bản phân chia di sản với tư cách chủ thể của giao dịch?",
+            "options": [
+                "A. Đạt – Người nhận di sản.",
+                "B. Mẹ của Đạt – Người đại diện theo pháp luật.",
+                "C. Anh trai của Đạt – Người Giám hộ.",
+                "D. Mẹ và anh trai của Đạt."
+            ]
+        },
+        {
+            "id": "9",
+            "question": "Trên cơ sở dữ liệu tại câu 7 và câu 8: Nay Đạt có nguyện vọng từ chối 50% trong số di sản bà ngoại để lại và mong muốn dành 50% di sản mình được nhận cho người anh trai cả của mình – bị tàn tật. Khi tiếp nhận nguyện vọng của Đạt, ứng xử của công chứng viên như thế nào trong trường hợp này được coi là phù hợp quy định của pháp luật?",
+            "options": [
+                "A. Thực hiện theo nguyện vọng của Đạt.",
+                "B. Đồng ý để Đạt từ chối nhận 50% trong số di sản do bà để lại. Từ chối yêu cầu dành 50% di sản mình được nhận cho người anh trai bị tàn tật.",
+                "C. Giải thích để Đạt hiểu: Đạt không thể từ chối vì Đạt chưa đủ tuổi và giải thích để Đạt hiểu được không thể có nội dung tặng cho trong văn bản từ chối nhận di sản.",
+                "D. Không có phương án nào tối ưu trong số các đáp án trên."
+            ]
+        },
+        {
+            "id": "10",
+            "question": "Anh Trần Nhật Bình tìm đến VPCC Hoa Cương để hỏi các thủ tục liên quan đến thừa kế. Tại đây, anh Bình trình bày: cha của anh chết sớm (khi anh và em trai chưa ra đời). Trên giấy chứng nhận quyền sử dụng đất có thông tin về người sử dụng đất là bà Nội và mẹ của Bình. Bà Nội chết 22/6/2025; em trai gần đây có biểu hiện trầm cảm, tâm thần. Mẹ nằm liệt giường. Nay anh Bình mong muốn làm thủ tục thừa kế của bà Nội (biết rằng, bà nội chỉ có một người con duy nhất là cha của Bình đã chết; ông nội và cha mẹ của bà đã chết). Nếu yêu cầu cung cấp giấy tờ thì anh chị sẽ yêu cầu cung cấp các loại giấy tờ nào liên quan đến nhân thân?",
+            "options": [
+                "A. Trích lục khai tử của cha, của bà; giấy chứng sinh của Bình, của cha Bình; giấy tờ tuỳ thân của Bình; giấy chứng nhận quyền sử dụng đất.",
+                "B. Trích lục khai tử của cha, của bà; giấy khai sinh của Bình, của cha Bình; giấy tờ tuỳ thân của Bình; giấy chứng nhận quyền sử dụng đất.",
+                "C. Trích lục khai tử của cha, của bà; giấy khai sinh của Bình, của cha Bình; giấy đăng ký kết hôn của mẹ, giấy tờ tuỳ thân của Bình; giấy chứng nhận quyền sử dụng đất.",
+                "D. Không phải là đáp án nào trong các đáp án trên."
+            ]
+        },
+        {
+            "id": "11",
+            "question": "Ai được nhận uỷ quyền theo luật định? Lựa chọn đáp án đúng nhất.",
+            "options": [
+                "A. Người từ đủ 15 tuổi trở lên.",
+                "B. Người từ đủ 18 tuổi trở lên.",
+                "C. Người có năng lực hành vi dân sự đầy đủ.",
+                "D. Người đủ năng lực (trình độ) thực hiện các giao dịch phù hợp."
+            ]
+        },
+        {
+            "id": "12",
+            "question": "Pháp nhân không được:",
+            "options": [
+                "A. Nhận thừa kế theo quy định của pháp luật.",
+                "B. Đại diện theo pháp luật cho cá nhân.",
+                "C. Đại diện theo uỷ quyền của cá nhân, pháp nhân.",
+                "D. Giám hộ."
+            ]
+        },
+        {
+            "id": "13",
+            "question": "Theo quy định của Luật doanh nghiệp, hợp đồng, giao dịch giữa công ty với đối tượng nào sau đây phải được Hội đồng thành viên chấp thuận?",
+            "options": [
+                "A. Tuấn là chồng của Lan – người mà vợ của Bình (người đại diện theo pháp luật của công ty) gọi bằng chị gái.",
+                "B. Trung là người đại diện theo uỷ quyền của công ty.",
+                "C. Nam – chú ruột của Lan (vợ Bình).",
+                "D. Nga – Người mà con gái thứ hai của Bình gọi bằng bà cô."
+            ]
+        },
+        {
+            "id": "14",
+            "question": "Phát biểu nào sau đây đúng?",
+            "options": [
+                "A. Việc thực hiện nghĩa vụ khi được hoãn vẫn được coi là thực hiện đúng thời hạn.",
+                "B. Biện pháp bảo đảm bằng cầm cố phát sinh hiệu lực đối kháng với bên thứ ba kể từ thời điểm bên nhận cầm cố chiếm giữ tài sản.",
+                "C. Nghĩa vụ được bảo đảm phải là nghĩa vụ hiện có.",
+                "D. Bên bảo lãnh khi đã cam kết bảo lãnh thì phải thực hiện nghĩa vụ bảo lãnh."
+            ]
+        },
+        {
+            "id": "15",
+            "question": "Theo quy định của BLDS, điều kiện “phải được sự đồng ý của người đó nếu họ có năng lực thể hiện ý chí của mình tại thời điểm yêu cầu” áp dụng đối với việc giám hộ cho đối tượng nào sau đây?",
+            "options": [
+                "A. Người chưa thành niên.",
+                "B. Người mất năng lực hành vi dân sự.",
+                "C. Người có khó khăn trong nhận thức, làm chủ hành vi.",
+                "D. Người bị hạn chế năng lực hành vi dân sự."
+            ]
+        },
+        {
+            "id": "16",
+            "question": "Bên nhận bảo đảm có quyền truy đòi tài sản khi nào?",
+            "options": [
+                "A. Khi đăng ký biện pháp bảo đảm.",
+                "B. Bên nhận bảo đảm nắm giữ tài sản.",
+                "C. Bên nhận bảo đảm chiếm giữ tài sản.",
+                "D. Tất cả đáp án trên."
+            ]
+        },
+        {
+            "id": "17",
+            "question": "Cầm giữ tài sản phát sinh từ thời điểm nào?",
+            "options": [
+                "A. Đến hạn theo thỏa thuận, bên cầm giữ chiếm giữ tài sản.",
+                "B. Đến hạn theo thỏa thuận, bên cầm giữ nắm giữ tài sản.",
+                "C. Các bên thỏa thuận, quyền cầm giữ phát sinh hiệu lực đối kháng với bên thứ ba.",
+                "D. Đến hạn thực hiện nghĩa vụ, bên có nghĩa vụ không thực hiện hoặc thực hiện không đúng nghĩa vụ."
+            ]
+        },
+        {
+            "id": "18",
+            "question": "Hiệu lực đối kháng đối với bên thứ ba không phát sinh trong tình huống nào sau đây?",
+            "options": [
+                "A. Theo thỏa thuận của các bên.",
+                "B. Kể từ thời điểm đăng ký.",
+                "C. Kể từ thời điểm bên nhận bảo đảm nắm giữ tài sản.",
+                "D. Kể từ thời điểm bên nhận bảo đảm chiếm giữ tài sản."
+            ]
+        },
+        {
+            "id": "19",
+            "question": "Ông A có yêu cầu xác nhận cha cho mình. Nhưng ông đã chết vào tháng 6/2024. Trước khi chết, ông có tâm nguyện được xác định cha cho mình. Ai có quyền yêu cầu tòa án xác định để thực hiện tâm nguyện của ông A?",
+            "options": [
+                "A. Tuấn - Bác ruột (anh trai của cha).",
+                "B. Hùng (cậu ruột).",
+                "C. Bất kỳ ai.",
+                "D. Tất cả đều sai."
+            ]
+        },
+        {
+            "id": "20",
+            "question": "Đơn vị đầu tư A đang thế chấp nhà ở có sẵn tại ngân hàng B để bảo đảm cho khoản vay. Nay bên A và ông C tìm đến văn phòng công chứng Lạp Thành để yêu cầu công chứng Hợp đồng mua bán nhà ở là căn hộ chung cư số 404D.1. Sau khi kiểm tra hồ sơ, công chứng viên có ý kiến: Hãy lựa chọn đáp án/những đáp án anh chị cho rằng không phù hợp quy định của pháp luật hiện hành?",
+            "options": [
+                "A. Công chứng viên từ chối vì nhà ở đang thế chấp.",
+                "B. Công chứng viên sẽ đồng ý nếu vào thời điểm công chứng, bên A cung cấp được bản chính giấy chứng nhận quyền sở hữu nhà ở.",
+                "C. Công chứng viên yêu cầu trường hợp chỉ có giải chấp thì nhà ở mới đủ điều kiện tham gia giao dịch mua bán.",
+                "D. Trường hợp không giải chấp thì chỉ cần bên nhận thế chấp đồng ý cho bán là nhà ở đủ điều kiện tham gia giao dịch mua bán."
+            ]
+        },
+        {
+            "id": "21",
+            "question": "Ngày 18/5/2026, Bên A (chủ đầu tư dự án nhà ở xã hội) và bên B tìm đến Văn phòng Công Chứng Tận Số để yêu cầu công chứng Hợp đồng mua bán nhà ở xã hội. Thông tin bên A cung cấp, nhà ở sẽ hoàn thành vào khoảng tháng 6/2027, giá mua bán: 500 triệu đồng. Các bên yêu cầu công chứng viên ghi nhận các thoả thuận sau: (1) Bên B sẽ thanh toán trước cho bên A: 200 triệu đồng ngay khi ký hợp đồng mua bán; (2) Bên B sẽ thanh toán cho bên A toàn bộ số tiền còn lại khi bên A bàn giao nhà; (3) Trong thời hạn 5 năm kể từ ngày thanh toán xong, bên B không được bán cho ai ngoài bên A; (4) Trong thời gian này, bên B chỉ được bán theo giá thị trường cho đối tượng có nhu cầu khi được sự đồng ý của bên A; (5) Sau khi được cấp giấy chứng nhận, bên B chỉ được ký hợp đồng đặt cọc, không được ký hợp đồng cho thuê. Là công chứng viên, anh chị đồng ý/không đồng ý ghi nhận nội dung thoả thuận nào?",
+            "options": [
+                "A. Không đồng ý ghi nhận thoả thuận 3, 4, 5 nhưng chỉ đồng ý thoả thuận 1.",
+                "B. Chỉ đồng ý thoả thuận (1) và (2).",
+                "C. Không đồng ý thoả thuận 5, đồng ý thoả thuận 1 và không đồng ý thoả thuận 4.",
+                "D. Không đồng ý ghi nhận nội dung thoả thuận nào."
+            ]
+        },
+        {
+            "id": "23",
+            "question": "Chọn đáp án đúng nhất trong các trường hợp sau?",
+            "options": [
+                "A. Tài sản bảo đảm phải thuộc sở hữu/sử dụng của bên bảo đảm.",
+                "B. Giá trị tài sản bảo đảm không phải bao giờ cũng phải lớn hơn hoặc bằng nghĩa vụ được bảo đảm.",
+                "C. Một tài sản bảo đảm chỉ được bảo đảm cho một nghĩa vụ.",
+                "D. Nghĩa vụ bảo đảm chỉ có thể là nghĩa vụ hiện tại hoặc nghĩa vụ trong tương lai."
+            ]
+        },
+        {
+            "id": "24",
+            "question": "Chọn đáp án sai?",
+            "options": [
+                "A. Biện pháp bảo đảm phát sinh hiệu lực đối kháng với người thứ ba từ khi đăng ký biện pháp bảo đảm.",
+                "B. Biện pháp bảo đảm phát sinh hiệu lực đối kháng với người thứ ba từ khi hợp đồng bảo đảm được công chứng, chứng thực.",
+                "C. Biện pháp bảo đảm phát sinh hiệu lực đối kháng với người thứ ba từ khi bên nhận bảo đảm chiếm giữ tài sản bảo đảm.",
+                "D. Biện pháp bảo đảm phát sinh hiệu lực đối kháng với người thứ ba từ khi bên nhận bảo đảm nắm giữ tài sản bảo đảm."
+            ]
+        },
+        {
+            "id": "25",
+            "question": "Phát biểu nào sau đây không phù hợp quy định của Bộ luật dân sự hiện hành?",
+            "options": [
+                "A. Bên có nghĩa vụ chỉ có thể uỷ quyền cho người thứ ba thay mình thực hiện nghĩa vụ nếu được bên có quyền đồng ý.",
+                "B. Việc không thực hiện hoặc thực hiện không đúng nghĩa vụ của người thứ ba không làm miễn trừ trách nhiệm của bên có nghĩa vụ đối với bên có quyền.",
+                "C. Đối với nghĩa vụ trả tiền thì bên có nghĩa vụ không phải bao giờ cũng phải trả tiền gốc và tiền lãi.",
+                "D. Khi tài sản là 5 tấn sắt phải nhận tham gia giao dịch nếu bản thì bên mua chỉ có thể giao tiền nơi cư trú của bên bán."
+            ]
+        },
+        {
+            "id": "26",
+            "question": "Theo quy định của Bộ luật Dân sự, trong các giao dịch sau, giao dịch nào mà bên thực hiện nghĩa vụ thay không phải là bên có nghĩa vụ trong quan hệ bảo đảm?",
+            "options": [
+                "A. Tín chấp.",
+                "B. Bảo lưu quyền sở hữu.",
+                "C. Bảo lãnh.",
+                "D. Cầm giữ tài sản."
+            ]
+        },
+        {
+            "id": "27",
+            "question": "Mục đích của việc ký cược theo quy định của Bộ luật Dân sự?",
+            "options": [
+                "A. Bảo đảm thực hiện nghĩa vụ dân sự.",
+                "B. Bảo đảm việc trả lại tài sản thuê.",
+                "C. Bảo đảm trả lại tài sản ký cược.",
+                "D. Bảo đảm giao kết hợp đồng."
+            ]
+        },
+        {
+            "id": "28",
+            "question": "Theo quy định của Bộ luật dân sự, bên nhận bảo đảm có quyền nhận chính tài sản bảo đảm để thay thế cho việc thực hiện nghĩa vụ của bên bảo đảm nếu các bên có thỏa thuận. Thời điểm thỏa thuận khi nào?",
+            "options": [
+                "A. Khi xác lập giao dịch bảo đảm.",
+                "B. Khi xử lý tài sản bảo đảm.",
+                "C. Trong quá trình thực hiện hợp đồng bảo đảm.",
+                "D. Khi đến hạn thực hiện nghĩa vụ mà bên bảo đảm không thực hiện nghĩa vụ bảo đảm."
+            ]
+        },
+        {
+            "id": "29",
+            "question": "Trường hợp một tài sản được dùng để bảo đảm thực hiện nhiều nghĩa vụ thì trách nhiệm xử lý tài sản thuộc về ai nếu các bên nhận bảo đảm không có thỏa thuận khác?",
+            "options": [
+                "A. Bên nhận bảo đảm đã thông báo về việc xử lý tài sản bảo đảm.",
+                "B. Các bên cùng nhận bảo đảm.",
+                "C. Bên nhận bảo đảm đầu tiên.",
+                "D. Theo sự lựa chọn của bên bảo đảm."
+            ]
+        },
+        {
+            "id": "30",
+            "question": "Khẳng định nào sau đây phù hợp với quy định của Bộ luật dân sự 2015 về người giám hộ của trẻ từ đủ 15 đến chưa đủ 18 tuổi?",
+            "options": [
+                "A. Người giám hộ có nghĩa vụ thực hiện các giao dịch dân sự vì lợi ích của người được giám hộ.",
+                "B. Người giám hộ có nghĩa vụ quản lý tài sản của người được giám hộ.",
+                "C. Người giám hộ có nghĩa vụ bảo vệ quyền, lợi ích hợp pháp của người được giám hộ.",
+                "D. Cả a,b,c đều đúng."
+            ]
+        },
+        {
+            "id": "31",
+            "question": "Theo quy định của Bộ luật Dân sự, trong các giao dịch sau, giao dịch nào mà bên thực hiện nghĩa vụ thay không phải là bên có nghĩa vụ trong quan hệ bảo đảm?",
+            "options": [
+                "A. Tín chấp.",
+                "B. Bảo lưu quyền sở hữu.",
+                "C. Bảo lãnh.",
+                "D. Cầm giữ tài sản."
+            ]
+        },
+        {
+            "id": "32",
+            "question": "Phát biểu nào sau đây phù hợp quy định của pháp luật?",
+            "options": [
+                "A. Không phải lúc nào, biện pháp bảo đảm phát sinh hiệu lực đối kháng với bên thứ ba cũng được ưu tiên thanh toán trước so với biện pháp bảo đảm không phát sinh hiệu lực đối kháng.",
+                "B. Biện pháp bảo đảm chỉ phát sinh hiệu lực đối kháng với bên thứ ba khi đăng ký tại cơ quan có thẩm quyền.",
+                "C. Biện pháp cầm cố phát sinh hiệu lực đối kháng với bên thứ ba khi và chỉ khi bên nhận cầm cố nắm giữ tài sản.",
+                "D. Tất cả đều đúng."
+            ]
+        },
+        {
+            "id": "33",
+            "question": "Ông A cho Công ty B thuê nhà với giá 30.000.000đ. Ngày 01/5/2025, ông A dùng căn nhà đang cho thuê để thế chấp tại ngân hàng H. Trường hợp các bên không có thoả thuận khác thì ứng xử trong tình huống nào sau đây của ông A được coi là tuân thủ quy định của pháp luật? Lựa chọn đáp án đúng nhất:",
+            "options": [
+                "A. Ông A không thông báo bằng văn bản cho Công ty B biết trước về việc dùng căn nhà để thế chấp.",
+                "B. Ông A không thông báo cho Ngân hàng H về việc căn nhà đang cho thuê.",
+                "C. Ông A chỉ thông báo bằng lời nói cho Công ty B biết trước về việc dùng căn nhà đang cho bên B thuê để thế chấp.",
+                "D. Ông A có gửi thông báo qua thư điện tử (email) trong thời hạn cho Ngân hàng H biết về việc căn nhà đang cho thuê."
+            ]
+        },
+        {
+            "id": "34",
+            "question": "Khi một tài sản được dùng để bảo đảm thực hiện nhiều nghĩa vụ thì:",
+            "options": [
+                "A. Tài sản đó bắt buộc phải có giá trị lớn hơn tổng nghĩa vụ được bảo đảm.",
+                "B. Tài sản đó luôn phải có giá trị lớn hơn tổng nghĩa vụ được bảo đảm.",
+                "C. Giá trị tài sản bảo đảm như thế nào so với tổng nghĩa vụ được bảo đảm thì do các bên thoả thuận.",
+                "D. Tất cả đều sai."
+            ]
+        },
+        {
+            "id": "35",
+            "question": "Phát biểu nào sau đây không phù hợp quy định của Bộ luật dân sự?",
+            "options": [
+                "A. Biện pháp bảo đảm phát sinh hiệu lực đối kháng với người thứ ba từ khi đăng ký biện pháp bảo đảm.",
+                "B. Biện pháp bảo đảm phát sinh hiệu lực đối kháng với người thứ ba từ khi bên nhận bảo đảm chiếm giữ tài sản bảo đảm.",
+                "C. Biện pháp bảo đảm phát sinh hiệu lực đối kháng với người thứ ba từ khi bên nhận bảo đảm chiếm hữu tài sản bảo đảm."
+            ]
+        },
+        {
+            "id": "36",
+            "question": "Trường hợp nào sau đây không làm chấm dứt việc giám hộ? Hãy chọn đáp án đúng nhất.",
+            "options": [
+                "A. Người giám hộ chết.",
+                "B. Người được giám hộ được nhận làm con nuôi.",
+                "C. Người chưa thành niên đã có người đại diện theo pháp luật.",
+                "D. Người có khó khăn trong nhận thức và làm chủ hành vi đã có năng lực hành vi dân sự đầy đủ."
+            ]
+        },
+        {
+            "id": "37",
+            "question": "Bên A cho bên B thuê chiếc xe ô tô thời hạn 3 tháng. Bên B ký cược số tiền 500 triệu đồng cho bên A. Các bên thoả thuận như thế nào thì phù hợp quy định của pháp luật?",
+            "options": [
+                "A. Hết thời hạn thuê, nếu bên B không trả tài sản thuê thì tài sản ký cược thuộc về bên A.",
+                "B. Hết thời hạn thuê, nếu bên B trả nhưng tài sản thuê không còn tình trạng lúc thuê thì tài sản ký cược thuộc về bên A.",
+                "C. Hết thời hạn thuê, nếu tài sản thuê không còn thì tài sản ký cược thuộc về bên A.",
+                "D. Tất cả đáp án trên đều đúng."
+            ]
+        },
+        {
+            "id": "38",
+            "question": "Uỷ ban nhân dân cấp xã không có người giám hộ cho người được giám hộ nào sau đây?",
+            "options": [
+                "A. Người chưa thành niên, người mất năng lực hành vi dân sự.",
+                "B. Người mất năng lực hành vi dân sự và người có khó khăn trong nhận thức, làm chủ hành vi.",
+                "C. Người bị hạn chế năng lực hành vi dân sự và người có khó khăn trong nhận thức, làm chủ hành vi.",
+                "D. Người có khó khăn trong nhận thức, làm chủ hành vi."
+            ]
+        },
+        {
+            "id": "39",
+            "question": "Quyền truy đòi tài sản của bên nhận tài sản bảo đảm phát sinh kể từ khi nào?",
+            "options": [
+                "A. Trong mọi trường hợp, bên nhận bảo đảm đã đăng ký biện pháp bảo đảm.",
+                "B. Biện pháp bảo đảm phát sinh hiệu lực đối kháng với bên thứ ba.",
+                "C. Bên nhận bảo đảm và bên bảo đảm thỏa thuận thời điểm bên nhận bảo đảm có quyền truy đòi tài sản.",
+                "D. Tài sản bảo đảm phát sinh hiệu lực đối kháng với bên thứ ba."
+            ]
+        },
+        {
+            "id": "40",
+            "question": "Theo pháp luật kinh doanh bất động sản, kinh doanh bất động sản dưới quy mô nhỏ được áp dụng đối với cá nhân khi:",
+            "options": [
+                "A. Cá nhân không thuộc trường hợp phải lập đơn vị đầu tư theo quy định của pháp luật về xây dựng, pháp luật về nhà ở.",
+                "B. Không thuộc trường hợp có giá trị quá 300 tỉ đồng trên một hợp đồng và có số lần giao dịch không quá 10 lần trong một năm. Trường hợp giao dịch 01 lần trong một năm thì không tính giá trị.",
+                "C. Cá nhân không thuộc trường hợp có giá trị quá 300 tỉ đồng trên một hợp đồng và có số lần giao dịch quá 10 lần trong một năm. Trường hợp giao dịch 01 lần trong một năm thì không tính giá trị.",
+                "D. Phải đủ điều kiện tại đáp án a và c."
+            ]
+        },
+        {
+            "id": "41",
+            "question": "Theo Bộ luật dân sự số 91/2015/QH13, phát biểu nào sau đây là đúng về thuê tài sản?",
+            "options": [
+                "A. Nếu không có thỏa thuận thì thời hạn thuê được xác định theo mục đích thuê.",
+                "B. Bên thuê có quyền cho thuê lại tài sản mà mình đã thuê.",
+                "C. Trong toàn bộ thời gian thuê, bên cho thuê phải tự mình sửa chữa những hư hỏng của tài sản.",
+                "D. Bên thuê phải chịu trách nhiệm về những hao mòn tự nhiên do sử dụng tài sản thuê."
+            ]
+        },
+        {
+            "id": "42",
+            "question": "Ông Hải và bà Hoa kết hôn năm 2004, có 3 con chung là Hùng sinh năm 2005, Hoàng sinh năm 2007, Vinh sinh năm 2010. Do cuộc sống có nhiều mâu thuẫn nên anh chị đã ly thân từ năm 2020. Ngày 20/10/2024, khi đang giải quyết thủ tục ly hôn thì ông Hải bị tai nạn phải cấp cứu trong bệnh viện. Trước khi chết, ông Hải có lập Di chúc được công chứng với nội dung để lại di sản là căn nhà cho anh Hoàng và truất quyền hưởng di sản của bà Hoa. Xác định người thừa kế của ông Hải?",
+            "options": [
+                "A. Anh Hoàng.",
+                "B. Anh Hoàng, bà Hoa.",
+                "C. Anh Hoàng, bà Hoa, cháu Vinh.",
+                "D. Anh Hoàng, bà Hoa, Anh Hùng, cháu Vinh."
+            ]
+        },
+        {
+            "id": "43",
+            "question": "Theo Bộ luật dân sự số 91/2015/QH13, trong thời hạn 05 ngày làm việc, kể từ ngày người di chúc miệng thể hiện ý chí cuối cùng thì di chúc phải được công chứng viên:",
+            "options": [
+                "A. Xác nhận chữ ký hoặc điểm chỉ của người làm chứng.",
+                "B. Chứng nhận di chúc miệng.",
+                "C. Chứng nhận di chúc trước mặt người làm chứng và người di chúc miệng.",
+                "D. Ký vào di chúc."
+            ]
+        },
+        {
+            "id": "44",
+            "question": "Theo Luật Đất đai số 31/2024/QH16, phát biểu nào sau đây là đúng?",
+            "options": [
+                "A. Tổ chức kinh tế không được nhận chuyển nhượng quyền sử dụng đất rừng phòng hộ của cá nhân.",
+                "B. Cá nhân không sinh sống trong khu vực rừng phòng hộ thì không được nhận chuyển nhượng quyền sử dụng đất trong khu vực rừng phòng hộ đó.",
+                "C. Cá nhân không trực tiếp sản xuất nông nghiệp được nhận chuyển nhượng đất trồng lúa nhưng phải thành lập tổ chức kinh tế theo quy định.",
+                "D. Tất cả các phương án trên đều sai."
+            ]
+        },
+        {
+            "id": "45",
+            "question": "Ông A bán cho ông B căn nhà tại thành phố Hà, các bên quyết định lựa chọn Văn phòng công chứng X để ký hợp đồng. Theo pháp luật về nhà ở, thỏa thuận nào sau đây phù hợp theo quy định của pháp luật?",
+            "options": [
+                "A. Ông A bán căn nhà cho ông B trong thời hạn 03 (ba) năm. Sau khi hết thời hạn, quyền sở hữu nhà ở được chuyển lại cho ông A theo thỏa thuận trong hợp đồng.",
+                "B. Hợp đồng mua bán có hiệu lực kể từ thời điểm bên bán nhận đủ tiền và bên mua nhận bàn giao nhà.",
+                "C. Ông B trả dần tiền mua nhà trong thời hạn 03 (ba) năm. Trong trường hợp ông B chết khi chưa trả hết tiền thì căn nhà thuộc sở hữu của ông A. Ông A có nghĩa vụ thanh toán toàn bộ số tiền mà ông B đã trả (nếu có) cho những người thừa kế của ông B.",
+                "D. Tất cả các phương án đều đúng."
+            ]
+        }
+    ],
+    "answersData": {
+        "1": "B",
+        "2": "A",
+        "3": "A,D",
+        "4": "D",
+        "5": "B",
+        "6": "C",
+        "7": "D",
+        "8": "A",
+        "9": "D",
+        "10": "D",
+        "11": "C",
+        "12": "B",
+        "13": "B",
+        "14": "A",
+        "15": "C",
+        "16": "D",
+        "17": "D",
+        "18": "A",
+        "19": "B",
+        "20": "A,B,C,D",
+        "21": "D",
+        "23": "A",
+        "24": "A,D",
+        "25": "C",
+        "26": "C",
+        "27": "B",
+        "28": "B",
+        "29": "D",
+        "30": "C",
+        "31": "B",
+        "32": "A",
+        "33": "A",
+        "34": "C",
+        "35": "C",
+        "36": "A",
+        "37": "D",
+        "38": "C",
+        "39": "D",
+        "40": "A",
+        "41": "C",
+        "42": "D",
+        "43": "B",
+        "44": "A",
+        "45": "A"
+    }
+}

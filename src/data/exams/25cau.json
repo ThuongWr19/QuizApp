@@ -1,0 +1,281 @@
+{
+    "examData": [
+        {
+            "id": "1",
+            "question": "Phát biểu nào sau đây không đúng?",
+            "options": [
+                "A. Việc ủy quyền quản lý nhà ở chỉ được thực hiện đối với nhà ở có sẵn.",
+                "B. Việc uỷ quyền quản lý nhà ở không bắt buộc phải có giấy chứng nhận quyền sở hữu.",
+                "C. Người được uỷ quyền quản lý nhà ở nhất thiết phải là cá nhân.",
+                "D. Nhà ở dù đã bàn giao, đã có biên bản nghiệm thu và đưa vào sử dụng nhưng chưa được cấp giấy chứng nhận vẫn xác định là nhà ở hình thành trong tương lai khi thực hiện giao dịch chuyển quyền sở hữu về nhà ở."
+            ]
+        },
+        {
+            "id": "2",
+            "question": "Ông Lý Tông Hàn là chủ sử dụng đất tại thửa đất số 54, tờ bản đồ số 03, địa chỉ xã Nam S, tỉnh H, diện tích 150m2. Ông dự định tặng cho một nửa quyền sử dụng đất cho người con trai của mình là Lý Đông Thăng (17 tuổi). Vợ của ông Hàn chết năm 2020. Hiện tại ông chưa kết hôn với ai. Ngày 04/4/2026, ông Hàn và ông Thăng đến Văn phòng Công chứng Vạn Cổ để yêu cầu công chứng Hợp đồng tặng cho và đề nghị công chứng viên Hà Mạnh Hùng ghi nhận các nội dung sau vào Hợp đồng. Là công chứng viên, anh chị đồng ý ghi nhận nội dung nào? (chọn 1 đáp án đúng nhất)",
+            "options": [
+                "A. Ông Thăng phải để cho cô ruột (em gái ông Hàn) ở đến khi sang thế giới bên kia.",
+                "B. Ông Thăng đồng ý trả khoản nợ 500 triệu đồng mà ông Hàn còn nợ tại ngân hàng SHK.",
+                "C. Khi em gái của ông Thăng đi lấy chồng, ông Thăng phải có trách nhiệm lo sắm lễ cưới và tổ chức cưới hỏi đàng hoàng.",
+                "D. Chăm sóc, nuôi dưỡng ông Hàn đến khi ông Hàn chết."
+            ]
+        },
+        {
+            "id": "3",
+            "question": "Ông Hàn và ông Thăng có nguyện vọng đứng chung trên giấy chứng nhận. Theo anh chị, ghi nhận như thế nào trong Hợp đồng tặng cho phần quyền sử dụng đất thì phù hợp với quy định của pháp luật đất đai? (chọn 1 đáp án đúng nhất)",
+            "options": [
+                "A. Ông Hàn đồng ý tặng cho và ông Thăng đồng ý nhận tặng cho ½ diện tích thửa đất.",
+                "B. Ông Hàn đồng ý tặng cho và ông Thăng đồng ý nhận tặng cho 50% diện tích thửa đất.",
+                "C. Ông Hàn đồng ý tặng cho và ông Thăng đồng ý nhận tặng cho ½ diện tích thửa đất tương đương 50% diện tích thửa đất.",
+                "D. Ông Hàn đồng ý tặng cho và ông Thăng đồng ý nhận tặng cho 75m2 tương đương 50% diện tích thửa đất."
+            ]
+        },
+        {
+            "id": "4",
+            "question": "Uỷ ban nhân dân cấp xã không cử người giám hộ cho người được giám hộ nào sau đây?",
+            "options": [
+                "A. Người chưa thành niên, người mất năng lực hành vi dân sự",
+                "B. Người mất năng lực hành vi dân sự và người có khó khăn trong nhận thức làm chủ hành vi.",
+                "C. Người bị hạn chế năng lực hành vi dân sự và người có khó khăn trong nhận thức, làm chủ hành vi.",
+                "D. Người có khó khăn trong nhận thức, làm chủ hành vi."
+            ]
+        },
+        {
+            "id": "5",
+            "question": "Lựa chọn đáp án đúng nhất trong các phát biểu sau:",
+            "options": [
+                "A. Việc lựa chọn người giám hộ có thể bằng văn bản hoặc hành vi cụ thể khác.",
+                "B. Văn bản cử người giám hộ phải được công chứng hoặc chứng thực.",
+                "C. Văn bản chỉ định người giám hộ là văn bản không cần công chứng vẫn có giá trị pháp lý.",
+                "D. Người giám hộ phải là người từ đủ 18 tuổi trở lên có năng lực hành vi dân sự đầy đủ."
+            ]
+        },
+        {
+            "id": "6",
+            "question": "Người có thu nhập thấp ở đô thị để được mua, thuê mua nhà ở xã hội không phải là đối tượng nào sau đây?",
+            "options": [
+                "A. Trường hợp người đứng đơn là người chưa kết hôn hoặc được xác nhận là độc thân đang nuôi con dưới tuổi thành niên thì thu nhập bình quân hàng tháng thực nhận không quá 25 triệu đồng tính theo Bảng tiền công, tiền lương do cơ quan, đơn vị, doanh nghiệp nơi đối tượng làm việc xác nhận",
+                "B. Trường hợp người đứng đơn đã kết hôn theo quy định của pháp luật thì người đứng đơn và vợ (chồng) của người đó có tổng thu nhập bình quân hàng tháng thực nhận không quá 40 triệu đồng tính theo Bảng tiền công, tiền lương do cơ quan, đơn vị, doanh nghiệp nơi đối tượng làm việc xác nhận.",
+                "C. Trường hợp người đứng đơn là người chưa kết hôn hoặc được xác nhận là độc thân thì có thu nhập bình quân hàng tháng thực nhận không quá 20 triệu đồng tính theo Bảng tiền công, tiền lương do cơ quan, đơn vị, doanh nghiệp nơi đối tượng làm việc xác nhận.",
+                "D. Không có đối tượng nào trong số các đối tượng trên."
+            ]
+        },
+        {
+            "id": "7",
+            "question": "Theo quy định của luật nhà ở hiện hành, Khái niệm về nhà ở riêng lẻ không bao gồm nhà ở nào sau đây?",
+            "options": [
+                "A. Nhà ở liền kề.",
+                "B. Nhà ở độc lập",
+                "C. Nhà Biệt thự",
+                "D. Nhà chỉ sử dụng mục đích để ở."
+            ]
+        },
+        {
+            "id": "8",
+            "question": "Ông A (bên thuê mua) và đơn vị B (bên cho thuê mua) giao kết Hợp đồng thuê mua nhà ở, giá thuê mua: 3.500.000.000đ, thời hạn thuê mua 5 năm tính từ ngày 01.9.2025. Các bên dự kiến đưa vào Hợp đồng các nội dung sau đây. Là Công chứng viên, anh chị đồng ý ghi nhận nội dung thoả thuận nào sau đây (lựa chọn đáp án đúng nhất)?",
+            "options": [
+                "A. Bên A thanh toán trước cho bên B: 2.000.000.000đ, số tiền còn lại bên A trả dần hằng tháng.",
+                "B. Bên A thanh toán trước cho bên B: 1.500.000.000đ, số tiền còn lại được tính thành tiền thuê nhà để trả hằng tháng cho bên B trong một thời hạn nhất định do các bên thỏa thuận.",
+                "C. Bên A thanh toán trước cho bên B: 1.500.000.000đ, số tiền còn lại bên A sẽ trả một lần vào ngày hết hạn Hợp đồng (31/8/2030) cho bên B.",
+                "D. Bên A thanh toán trước cho bên B: 2.500.000.000đ, số tiền còn lại được tính thành tiền thuê nhà để trả hằng tháng cho bên B trong một thời hạn nhất định do các bên thỏa thuận."
+            ]
+        },
+        {
+            "id": "9",
+            "question": "Ông A và ông B có mong muốn ký kết Văn bản về việc ông A để cho ông B được canh tác trên thửa ruộng 1.000m2 (đã được cấp giấy chứng nhận). Thời hạn là 10 năm (tính từ 31/3/2026). Là công chứng viên, anh chị hướng dẫn ông A và ông B ký kết loại văn bản nào sau đây thì phù hợp quy định của pháp luật?",
+            "options": [
+                "A. Hợp đồng mượn đất.",
+                "B. Hợp đồng cho sử dụng nhờ quyền sử dụng đất.",
+                "C. Văn bản thoả thuận về việc đồng ý cho sử dụng quyền sử dụng đất",
+                "D. Không phải loại văn bản nào trong các văn bản trên."
+            ]
+        },
+        {
+            "id": "10",
+            "question": "Bổ sung dữ liệu ở câu 9: Trường hợp chỉ bên B chết thì ai được thừa kế tài sản theo pháp luật? Lựa chọn đáp án đúng nhất:",
+            "options": [
+                "A. Người thừa kế của A được thừa kế toàn bộ tài sản.",
+                "B. Người thừa kế của B được thừa kế toàn bộ tài sản.",
+                "C. Người thừa kế của A được thừa kế quyền sử dụng đất, người thừa kế của B được thừa kế tài sản gắn liền với đất có được do B đầu tư, canh tác.",
+                "D. Người thừa kế của A không được thừa kế và người thừa kế của B được thừa kế tài sản gắn liền với đất có được do B đầu tư, canh tác."
+            ]
+        },
+        {
+            "id": "11",
+            "question": "Bổ sung dữ liệu câu 9: Khi kiểm tra hồ sơ, Công chứng viên phát hiện, thời hạn sử dụng đất đến 15/10/2033. Ứng xử nào sau đây của Công chứng viên phù hợp quy định của pháp luật? Lựa chọn 01 đáp án anh chị cho rằng phù hợp?",
+            "options": [
+                "A. Hướng dẫn các bên làm thủ tục gia hạn.",
+                "B. Tiếp tục tiếp nhận hồ sơ và công chứng theo yêu cầu của A và B.",
+                "C. Từ chối yêu cầu công chứng của các bên.",
+                "D. Giải thích cho người yêu cầu công chứng rõ các quy định có liên quan đến thời hạn và tiếp nhận yêu cầu công chứng nếu các bên vẫn có nhu cầu công chứng."
+            ]
+        },
+        {
+            "id": "12",
+            "question": "Bổ sung dữ liệu câu 9: Khi cung cấp hồ sơ, bên A xuất trình văn bản uỷ quyền của ông M và H - người có chung quyền sử dụng đất với bên A. Thời hạn uỷ quyền đến 31/12/2030, nội dung uỷ quyền: thực hiện tất cả quyền của người sử dụng đất. Công chứng viên xác định lại thông tin giữa A và B về thời hạn cho sử dụng 1.000m2 để canh tác: 10 năm tính từ ngày 31.3.2026. Nay các bên có yêu cầu công chứng văn bản đồng ý của bên A để bên B được canh tác trên diện tích 1.000m2 với thời hạn như trên. Là Công chứng viên anh chị xử lý như thế nào thì phù hợp quy định của Bộ luật dân sự hiện hành? Lựa chọn đáp án tối ưu nhất.",
+            "options": [
+                "A. Giải thích để các bên hiểu về việc không thể công chứng vì thời hạn uỷ quyền chỉ còn 4 năm trong khi thời hạn cho sử dụng 10 năm.",
+                "B. Giải thích cho bên A hiểu về việc hậu quả pháp lý của việc ký văn bản đồng ý cho bên B sử dụng 1.000m2 với thời hạn 10 năm. Và đề nghị làm việc với M, H, đồng thời mời M, H có mặt tại VPCC để lập văn bản đồng ý để bên A ký Văn bản đồng ý cho bên B sử dụng 1.000m2 với thời hạn 10 năm.",
+                "C. Thực hiện việc công chứng như thủ tục thông thường vì đã đủ hồ sơ yêu cầu công chứng.",
+                "D. Không có phương án nào tối ưu."
+            ]
+        },
+        {
+            "id": "13",
+            "question": "Trường hợp nào sau đây chưa đúng quy định của Bộ luật dân sự?",
+            "options": [
+                "A. Một tài sản có thể được dùng để bảo đảm thực hiện nhiều nghĩa vụ... Mỗi lần bảo đảm bắt buộc phải lập thành văn bản.",
+                "B. Theo quy định, Bên nhận bảo đảm chỉ được xử lý tài sản bảo đảm khi Đến hạn thực hiện nghĩa vụ được bảo đảm mà bên có nghĩa vụ không thực hiện hoặc thực hiện không đúng nghĩa vụ.",
+                "C. Tài sản bảo đảm phải thuộc quyền sở hữu của bên bảo đảm.",
+                "D. Không phải bao giờ một bên làm mất tài sản của bên kia cũng phải bồi thường thiệt hại."
+            ]
+        },
+        {
+            "id": "14",
+            "question": "Ngày 15/3/2026, ông Nguyễn Văn A đến VPCC Nam Hồng yêu cầu công chứng Hợp đồng tặng cho quyền sử dụng đất, sau khi kiểm tra giấy chứng nhận quyền sử dụng, quyền sở hữu tài sản gắn liền với đất (được cấp ngày 13/01/2026). Khi đối chiếu căn cước công dân (cấp ngày 15/7/2025), công chứng viên Mai Hiền phát hiện giấy chứng nhận có sai sót về tên người sử dụng đất. Theo quy định của Luật đất đai, hướng dẫn nào sau đây của công chứng viên Mai Hiền phù hợp quy định của pháp luật hiện hành?",
+            "options": [
+                "A. Hướng dẫn ông A yêu cầu cơ quan có thẩm quyền cập nhật biến động trên giấy chứng nhận đã cấp.",
+                "B. Hướng dẫn ông A yêu cầu cơ quan có thẩm quyền cải chính thông tin trên giấy chứng nhận đã cấp.",
+                "C. Hướng dẫn ông A yêu cầu cơ quan có thẩm quyền đính chính thông tin người sử dụng đất.",
+                "D. Hướng dẫn ông A yêu cầu cơ quan có thẩm quyền cấp đổi giấy chứng nhận đã cấp."
+            ]
+        },
+        {
+            "id": "15",
+            "question": "Theo quy định của pháp luật về công chứng, hành vi nào sau đây của công chứng viên không bị nghiêm cấm?",
+            "options": [
+                "A. Tham gia quản lý doanh nghiệp",
+                "B. Tham gia quản lý hộ kinh doanh",
+                "C. Tham gia quản lý Hợp tác xã.",
+                "D. Tất cả hành vi trên đều bị nghiêm cấm."
+            ]
+        },
+        {
+            "id": "16",
+            "question": "Ngày 15 tháng 10 năm 2025, Công chứng viên Thái Thanh được VPCC Phát Lát bố trí hướng dẫn tập sự cho anh Trần Quốc Bình. Ngày 05/3/2026, CCV Thanh bị cơ quan có thẩm quyền xử phạt vi phạm hành chính trong khi hành nghề. Trong trường hợp này, việc đầu tiên của VPCC Phát Lát cần làm gì để phù hợp quy định của Luật công chứng hiện hành (Lựa chọn đáp án đúng nhất)?",
+            "options": [
+                "A. VPCC Phát Lát phân công công chứng viên khác tiếp tục hướng dẫn tập sự cho anh Trần Quốc Bình.",
+                "B. Báo cáo Sở Tư pháp để chỉ định tổ chức hành nghề công chứng khác nhận người tập sự.",
+                "C. VPCC Phát Lát phân công công chứng viên Nguyễn Trường Khoa tiếp tục hướng dẫn tập sự cho anh Trần Quốc Bình.",
+                "D. VPCC Phát Lát phân công công chứng viên khác đủ điều kiện tiếp tục hướng dẫn tập sự cho anh Trần Quốc Bình."
+            ]
+        },
+        {
+            "id": "17",
+            "question": "Trường hợp nào sau đây không phải là điều kiện xác lập quyền sở hữu nhà ở trong giao dịch mua bán theo quy định của Luật nhà ở?",
+            "options": [
+                "A. Thanh toán đủ tiền mua.",
+                "B. Nhận bàn giao nhà ở.",
+                "C. Ký kết hợp đồng mua bán.",
+                "D. Hoàn thành việc xây dựng nhà ở theo quy định của pháp luật về xây dựng."
+            ]
+        },
+        {
+            "id": "18",
+            "question": "Trường hợp nào sau đây không phải là yếu tố định đoạt theo quy định của Bộ luật dân sự?",
+            "options": [
+                "A. Thế chấp tài sản có điều kiện.",
+                "B. Chuyển quyền sử dụng đất.",
+                "C. Tiêu dùng tài sản.",
+                "D. Tiêu huỷ tài sản."
+            ]
+        },
+        {
+            "id": "19",
+            "question": "Theo quy định của Bộ luật dân sự, Vật có giá trị không phải là đối tượng của giao dịch bảo đảm nào sau đây?",
+            "options": [
+                "A. Thế chấp.",
+                "B. Ký quỹ.",
+                "C. Ký cược.",
+                "D. Đặt cọc."
+            ]
+        },
+        {
+            "id": "20",
+            "question": "Văn phòng công chứng Hoa Hạ nhận thụ uỷ đối với hợp đồng uỷ quyền (bên uỷ quyền và bên được uỷ quyền không đến cùng một tổ chức hành nghề công chứng), khi ký văn bản công chứng, Công chứng viên thuộc Văn phòng công chứng Hoa Hạ không ký vào trang lời chứng của Công chứng viên thuộc văn phòng công chứng Nhất Nam (bên thụ uỷ). Trong trường hợp này, phát biểu nào sau đây phù hợp quy định của pháp luật hiện hành?",
+            "options": [
+                "A. Việc Công chứng viên thuộc Văn phòng công chứng Hoa Hạ không ký vào trang lời chứng của Công chứng viên thuộc văn phòng công chứng Nhất Nam (bên thụ uỷ) là đúng vì lời chứng đó không phải của VPCC Hoa Hạ.",
+                "B. Công chứng viên thuộc Văn phòng công chứng Hoa Hạ phải ký vào trang lời chứng của Công chứng viên thuộc văn phòng công chứng Nhất Nam (bên thụ uỷ) vì theo quy định, công chứng viên phải ký vào từng trang của văn bản công chứng, mà lời chứng của VPCC Nhất Nam là một phần của Văn bản công chứng.",
+                "C. Công chứng viên thuộc Văn phòng công chứng Hoa Hạ không nhất thiết phải ký vào trang lời chứng của Công chứng viên thuộc văn phòng công chứng Nhất Nam (bên thụ uỷ) vì pháp luật không quy định phải ký.",
+                "D. Công chứng viên thuộc Văn phòng công chứng Hoa Hạ ký vào trang lời chứng của Công chứng viên thuộc văn phòng công chứng Nhất Nam (bên thụ uỷ) nếu thấy cần thiết hoặc yêu cầu của người yêu cầu công chứng."
+            ]
+        },
+        {
+            "id": "21",
+            "question": "Văn phòng công chứng Hoa Hạ nhận thụ uỷ đối với hợp đồng uỷ quyền (bên uỷ quyền và bên được uỷ quyền không đến cùng một tổ chức hành nghề công chứng), khi ký văn bản công chứng, Công chứng viên thuộc Văn phòng công chứng Hoa Hạ phát hiện trong văn bản công chứng có lỗi địa chỉ thửa đất Long Điền so với Phong Điền. Xử lý theo phương án nào sau đây của Công chứng viên Văn phòng Công chứng Hoa Hạ là phù hợp quy định của pháp luật?",
+            "options": [
+                "A. Từ chối yêu cầu công chứng.",
+                "B. Sửa lỗi kỹ thuật.",
+                "C. Hướng dẫn cho người yêu cầu công chứng yêu cầu VPCC Nhất Nam sửa lỗi kỹ thuật.",
+                "D. Để tạo điều kiện cho khách hàng, VPCC Hoa Hạ liên hệ với VPCC Nhất Nam về lỗi kỹ thuật. Được sự uỷ thác của VPCC Nhất Nam, Công chứng viên Văn phòng công chứng Hoa Hạ chủ động sửa lỗi và hoàn tất thủ tục công chứng."
+            ]
+        },
+        {
+            "id": "22",
+            "question": "Bà Trần Thị Khánh kết hôn với ông Lý Tất Bình năm 1998. Trong quá trình chung sống, bà Khánh và ông Bình tạo lập được khối tài sản chung gồm căn nhà 3 tầng (trị giá 3,8 tỉ đồng). Thửa đất (không có nhà trị giá 1,9 tỉ đồng). Tháng 7/2025, ông bà ly hôn chỉ giải quyết yêu cầu về tình cảm và con cái. Nay ông bà tìm đến VPCC Mai Yến Ly để yêu cầu phân chia tài sản. Theo anh chị, loại văn bản nào sau đây phù hợp quy định pháp luật?",
+            "options": [
+                "A. Văn bản phân chia tài sản chung của vợ chồng.",
+                "B. Văn bản phân chia tài sản chung của vợ chồng trong thời kỳ hôn nhân.",
+                "C. Văn bản phân chia tài sản chung của vợ chồng sau thời kỳ hôn nhân.",
+                "D. Văn bản phân chia tài sản chung."
+            ]
+        },
+        {
+            "id": "23",
+            "question": "Bổ sung dữ liệu tại câu 22: Được biết trước khi ly hôn, bà Khánh và ông Bình đã thực hiện việc phân chia 1 tài sản chung là chiếc xe CX5 trị giá 1,2 tỉ đồng. Theo đó, ông Bình được phân chia chiếc xe này và được ông Bình sử dụng để chạy dịch vụ. Hỏi loại tài sản nào sau đây vẫn là tài sản chung của vợ chồng?",
+            "options": [
+                "A. Số tiền thu được từ dịch vụ chạy xe.",
+                "B. Chiếc xe đã phân chia.",
+                "C. Giá trị ½ chiếc xe đã phân chia.",
+                "D. Không có tài sản nào."
+            ]
+        },
+        {
+            "id": "24",
+            "question": "Bổ sung dữ liệu tại câu 22: Không thống nhất được việc phân chia di sản, ông bà quyết định lập di chúc chung và yêu cầu công chứng viên chứng nhận. Trong đó, ông bà nêu ý nguyện: \"Di chúc này có hiệu lực khi người cuối cùng chết\" (mục đích của ông bà là để các con đủ trưởng thành và chín chắn khi đó mới phân chia di sản). Quan điểm của anh chị như thế nào trong tình huống này để khi những người thừa kế thực hiện quyền thừa kế không gặp bất kỳ khó khăn, vướng mắc nào? Lựa chọn đáp án phù hợp nhất.",
+            "options": [
+                "A. Đồng ý ghi nhận theo ý nguyện của ông bà.",
+                "B. Giải thích và hướng dẫn ông bà ghi nhận theo hướng: \"di sản này chỉ được phân chia khi người cuối cùng chết\".",
+                "C. Giải thích và hướng dẫn ông bà ghi nhận theo hướng: \"di sản chỉ được phân chia khi người con trai út 27 tuổi\".",
+                "D. Giải thích và hướng dẫn ông bà ghi nhận theo hướng: \"di sản sẽ được phân chia toàn bộ khi một trong hai người chết\"."
+            ]
+        },
+        {
+            "id": "25",
+            "question": "Giao dịch nào sau đây bắt buộc phải bằng văn bản?",
+            "options": [
+                "A. Hợp đồng Hợp tác",
+                "B. Hợp đồng mua bán tài sản",
+                "C. Hợp đồng uỷ quyền.",
+                "D. Hợp đồng đặt cọc."
+            ]
+        }
+    ],
+    "answersData": {
+        "1": "C",
+        "2": "D",
+        "3": "B",
+        "4": "D",
+        "5": "C",
+        "6": "A",
+        "7": "D",
+        "8": "B",
+        "9": "C",
+        "10": "D",
+        "11": "D",
+        "12": "B",
+        "13": "C",
+        "14": "C",
+        "15": "B",
+        "16": "D",
+        "17": "C",
+        "18": "A",
+        "19": "B",
+        "20": "B",
+        "21": "C",
+        "22": "D",
+        "23": "D",
+        "24": "B",
+        "25": "A"
+    }
+}

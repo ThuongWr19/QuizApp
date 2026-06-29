@@ -1,0 +1,555 @@
+{
+    "examData": [
+        {
+            "id": "1",
+            "question": "Trường hợp các bên không có thỏa thuận, theo quy định của Bộ luật dân sự, Bên ủy quyền có quyền đơn phương chấm dứt hợp đồng ủy quyền không khi Hợp đồng uỷ quyền không có thời hạn?",
+            "options": [
+                "A. Có, bất cứ lúc nào.",
+                "B. Không, trừ trường hợp có thỏa thuận khác",
+                "C. Chỉ khi có lý do chính đáng",
+                "D. Chỉ khi có sự đồng ý của người được ủy quyền"
+            ]
+        },
+        {
+            "id": "2",
+            "question": "Trong hoạt động công chứng, Hợp đồng ủy quyền phải được lập thành văn bản khi nào?",
+            "options": [
+                "A. Khi giá trị ủy quyền trên 100 triệu đồng",
+                "B. Khi thời hạn ủy quyền trên 1 năm",
+                "C. Khi ủy quyền liên quan đến bất động sản",
+                "D. Tất cả các trường hợp trên."
+            ]
+        },
+        {
+            "id": "3",
+            "question": "Theo quy định của Bộ luật dân sự, trách nhiệm của người được ủy quyền khi thực hiện công việc ủy quyền là gì?",
+            "options": [
+                "A. Chịu trách nhiệm về kết quả công việc",
+                "B. Chịu trách nhiệm về quá trình thực hiện công việc",
+                "C. Chịu trách nhiệm về thiệt hại xảy ra",
+                "D. Tất cả các trường hợp trên."
+            ]
+        },
+        {
+            "id": "4",
+            "question": "Theo quy định hiện hành, Hợp đồng ủy quyền có thể được sửa đổi khi nào?",
+            "options": [
+                "A. Khi có sự đồng ý của một trong hai bên.",
+                "B. Theo thỏa thuận của các bên.",
+                "C. Theo yêu cầu của công việc.",
+                "D. Do tình huống bất khả kháng."
+            ]
+        },
+        {
+            "id": "5",
+            "question": "Khi hợp đồng ủy quyền hết hiệu lực, người được ủy quyền có quyền tiếp tục thực hiện công việc ủy quyền không?",
+            "options": [
+                "A. Có, nếu được người ủy quyền đồng ý",
+                "B. Không, trừ trường hợp có thỏa thuận khác",
+                "C. Chỉ khi có lý do chính đáng",
+                "D. Không, phải dừng ngay lập tức."
+            ]
+        },
+        {
+            "id": "6",
+            "question": "Lựa chọn đáp án đúng nhất?",
+            "options": [
+                "A. Bất kỳ Cơ quan nhà nước nào cũng có thể là người quản lý di sản nếu được những người thừa kế lựa chọn.",
+                "B. Người quản lý di sản bắt buộc phải là một trong những người thừa kế theo di chúc.",
+                "C. Người quản lý di sản có quyền định đoạt đối với di sản do mình quản lý.",
+                "D. Người quản lý có thể đồng thời là người phân chia di sản."
+            ]
+        },
+        {
+            "id": "7",
+            "question": "Đâu là biểu hiện đúng của việc từ chối hưởng di sản thừa kế?",
+            "options": [
+                "A. Nhượng lại phần mình được hưởng cho những người thừa kế.",
+                "B. Thể hiện ý chí không nhận di sản khi hợp những người thừa kế.",
+                "C. Thông báo cho những người thừa kế khác biết về việc mình không nhận di sản.",
+                "D. Lập văn bản từ chối trước thời điểm phân chia di sản thừa kế."
+            ]
+        },
+        {
+            "id": "8",
+            "question": "Phát biểu nào sau đây không đúng về quyền của người lập di chúc? Lựa chọn đáp án đúng nhất.",
+            "options": [
+                "A. Chỉ định người giữ di chúc, người quản lý di sản.",
+                "B. Chỉ định người thừa kế, truất quyền hưởng di sản của người thừa kế.",
+                "C. Xác định phần di sản mà mỗi người thừa kế được hưởng.",
+                "D. Giao nghĩa vụ cho người khác."
+            ]
+        },
+        {
+            "id": "9",
+            "question": "Khi có sự thay đổi chủ sở hữu tài sản thuê, hợp đồng thuê tài sản sẽ:",
+            "options": [
+                "A. Tự động chấm dứt",
+                "B. Tiếp tục có hiệu lực với chủ sở hữu mới nếu bên thuê đồng ý",
+                "C. Tự động chuyển giao cho chủ sở hữu mới",
+                "D. Cần được ký lại với chủ sở hữu mới"
+            ]
+        },
+        {
+            "id": "10",
+            "question": "Bên thuê tài sản có quyền đơn phương chấm dứt hợp đồng thuê khi:",
+            "options": [
+                "A. Bên cho thuê tăng tiền thuê mà không có thỏa thuận",
+                "B. Tài sản thuê không đảm bảo chất lượng như hợp đồng",
+                "C. Bên cho thuê vi phạm nghĩa vụ bảo trì tài sản",
+                "D. Tất cả các trường hợp trên"
+            ]
+        },
+        {
+            "id": "11",
+            "question": "Khi tài sản thuê bị hư hỏng do lỗi của bên thuê, bên cho thuê có quyền:",
+            "options": [
+                "A. Yêu cầu bên thuê sửa chữa và bồi thường",
+                "B. Hủy hợp đồng và yêu cầu bồi thường",
+                "C. Yêu cầu tăng tiền thuê",
+                "D. Không có quyền gì."
+            ]
+        },
+        {
+            "id": "12",
+            "question": "Ông A muốn lập di chúc để định đoạt tài sản cho các con cháu. Tài sản nào dưới đây ông A không được định đoạt?",
+            "options": [
+                "A. Quyền sử dụng thửa đất tại phường An Hải, tp HCM là tài sản riêng của ông A.",
+                "B. Phần quyền sở hữu ngôi nhà trong khối tài sản chung với bà B mà ông A và B đang có tên trên giấy chứng nhận.",
+                "C. Toàn bộ số tiền phúng điếu thu được từ việc tổ chức đám tang của ông A khi ông A chết.",
+                "D. Ngôi nhà mà ông A được anh trai tặng trong thời kỳ hôn nhân."
+            ]
+        },
+        {
+            "id": "13",
+            "question": "Phát biểu nào sau đây đúng?",
+            "options": [
+                "A. Nếu không có nhu cầu lập di chúc bằng văn bản, người để lại di sản có thể di chúc miệng.",
+                "B. Di chúc miệng phải có 3 người làm chứng.",
+                "C. Trong thời hạn 03 ngày làm việc kể từ ngày người di chúc miệng thể hiện ý chí cuối cùng, di chúc phải được người có thẩm quyền xác nhận chữ ký hoặc điểm chỉ của người làm chứng.",
+                "D. Sau 03 tháng, kể từ ngày di chúc miệng mà người lập di chúc còn sống thì di chúc miệng mặc nhiên bị huỷ bỏ."
+            ]
+        },
+        {
+            "id": "14",
+            "question": "Nhận định nào sau đây đúng về chế độ đại diện giữa vợ và chồng? Lựa chọn đáp án phù hợp nhất.",
+            "options": [
+                "A. Vợ/chồng chỉ đại diện hợp pháp của nhau khi có ủy quyền hoặc toà án chỉ định.",
+                "B. Vợ/chồng chỉ đại diện hợp pháp của nhau khi và chỉ khi được sự đồng ý của người kia.",
+                "C. Vợ/chồng đại diện hợp pháp của nhau là căn cứ để xác lập giao dịch dân sự.",
+                "D. Vợ/chồng đại diện hợp pháp của nhau khi người còn lại là người được giám hộ."
+            ]
+        },
+        {
+            "id": "15",
+            "question": "Trong trường hợp quyền hưởng dụng về nhà ở chấm dứt do hết thời hạn, người hưởng dụng có quyền:",
+            "options": [
+                "A. Yêu cầu bồi thường giá trị cải tạo nhà nếu có thỏa thuận",
+                "B. Yêu cầu trả lại giá trị quyền hưởng dụng",
+                "C. Yêu cầu được tiếp tục ở lại",
+                "D. Không có quyền gì"
+            ]
+        },
+        {
+            "id": "16",
+            "question": "Người hưởng dụng có quyền:",
+            "options": [
+                "A. Cho thuê lại tài sản hưởng dụng nếu có thỏa thuận",
+                "B. Bán quyền hưởng dụng",
+                "C. Thế chấp quyền hưởng dụng",
+                "D. Không được thực hiện các quyền trên nếu không có thỏa thuận"
+            ]
+        },
+        {
+            "id": "17",
+            "question": "Trong trường hợp nghĩa vụ dân sự không có điều khoản về thời hạn thực hiện, bên có quyền có thể yêu cầu bên có nghĩa vụ thực hiện nghĩa vụ:",
+            "options": [
+                "A. Ngay lập tức",
+                "B. Trong thời gian hợp lý",
+                "C. Sau khi có thông báo trước",
+                "D. Không thể yêu cầu"
+            ]
+        },
+        {
+            "id": "18",
+            "question": "Khi có nhiều người cùng có nghĩa vụ với một người có quyền, nếu không có thỏa thuận khác, các người có nghĩa vụ:",
+            "options": [
+                "A. Có nghĩa vụ liên đới",
+                "B. Có nghĩa vụ riêng rẽ",
+                "C. Có nghĩa vụ theo phần",
+                "D. Không có nghĩa vụ"
+            ]
+        },
+        {
+            "id": "19",
+            "question": "Nghĩa vụ dân sự chấm dứt trong trường hợp:",
+            "options": [
+                "A. Nghĩa vụ đã được thực hiện",
+                "B. Nghĩa vụ được miễn",
+                "C. Nghĩa vụ được bù trừ",
+                "D. Tất cả các trường hợp trên"
+            ]
+        },
+        {
+            "id": "20",
+            "question": "Trong trường hợp các bên không có thỏa thuận, Đại diện theo ủy quyền không chấm dứt trong trường hợp:",
+            "options": [
+                "A. Thời hạn ủy quyền đã hết nhưng công việc ủy quyền chưa hoàn thành.",
+                "B. Người được ủy quyền đơn phương chấm dứt việc ủy quyền.",
+                "C. Bên được ủy quyền đã thực hiện được ½ nghĩa vụ theo thỏa thuận nay bên ủy quyền yêu cầu hủy bỏ việc ủy quyền.",
+                "D. Tất cả trường hợp trên đều không chấm dứt Hợp đồng ủy quyền."
+            ]
+        },
+        {
+            "id": "21",
+            "question": "Trong trường hợp tài sản chung không thể chia, nếu các chủ sở hữu không có thỏa thuận khác, việc định đoạt tài sản chung phải:",
+            "options": [
+                "A. Được tất cả các chủ sở hữu đồng ý.",
+                "B. Được đa số chủ sở hữu đồng ý.",
+                "C. Do một chủ sở hữu quyết định.",
+                "D. Do tòa án quyết định."
+            ]
+        },
+        {
+            "id": "22",
+            "question": "Khi một trong các chủ sở hữu chung muốn định đoạt tài sản chung, nhưng các chủ sở hữu khác không đồng ý, trường hợp này:",
+            "options": [
+                "A. Phải được sự chấp thuận của tất cả các chủ sở hữu.",
+                "B. Có thể yêu cầu tòa án cho phép định đoạt.",
+                "C. Được quyền định đoạt phần mình.",
+                "D. Không được định đoạt."
+            ]
+        },
+        {
+            "id": "23",
+            "question": "Khi chia tài sản chung, nếu không có thỏa thuận khác, các chủ sở hữu có quyền:",
+            "options": [
+                "A. Yêu cầu chia tài sản chung bất cứ lúc nào.",
+                "B. Yêu cầu chia tài sản chung sau 5 năm.",
+                "C. Yêu cầu chia tài sản chung khi có lý do chính đáng.",
+                "D. Không có quyền yêu cầu chia."
+            ]
+        },
+        {
+            "id": "24",
+            "question": "Trong trường hợp tài sản chung không thể chia, các chủ sở hữu có thể:",
+            "options": [
+                "A. Yêu cầu định đoạt tài sản chung và chia tiền thu được.",
+                "B. Yêu cầu một chủ sở hữu mua lại phần của các chủ sở hữu khác.",
+                "C. Yêu cầu chia tài sản chung theo giá trị.",
+                "D. Tất cả các trường hợp trên."
+            ]
+        },
+        {
+            "id": "25",
+            "question": "Trong trường hợp tài sản chung không thể chia, các chủ sở hữu có thể:",
+            "options": [
+                "A. Yêu cầu định đoạt tài sản chung và chia tiền thu được.",
+                "B. Yêu cầu một chủ sở hữu mua lại phần của các chủ sở hữu khác.",
+                "C. Yêu cầu chia tài sản chung theo giá trị.",
+                "D. Tất cả các trường hợp trên."
+            ]
+        },
+        {
+            "id": "26",
+            "question": "Trong trường hợp có nhiều tài sản thế chấp để bảo đảm thực hiện nhiều nghĩa vụ, nếu không có thỏa thuận khác, việc xử lý tài sản thế chấp được thực hiện:",
+            "options": [
+                "A. Theo thứ tự ưu tiên của các nghĩa vụ",
+                "B. Theo tỷ lệ giá trị của các nghĩa vụ",
+                "C. Theo yêu cầu của bên thế chấp",
+                "D. Theo quyết định của tòa án"
+            ]
+        },
+        {
+            "id": "27",
+            "question": "Khi có nhiều người cùng thế chấp một tài sản để bảo đảm thực hiện nghĩa vụ, nếu không có thỏa thuận khác, bên thế chấp:",
+            "options": [
+                "A. Có nghĩa vụ liên đới",
+                "B. Có nghĩa vụ theo phần",
+                "C. Có nghĩa vụ theo tỷ lệ giá trị tài sản thế chấp",
+                "D. Không có nghĩa vụ"
+            ]
+        },
+        {
+            "id": "28",
+            "question": "Trong trường hợp tài sản thế chấp là tài sản chung, việc xử lý tài sản thế chấp phải:",
+            "options": [
+                "A. Được tất cả các chủ sở hữu đồng ý",
+                "B. Được đa số chủ sở hữu đồng ý",
+                "C. Do một chủ sở hữu quyết định",
+                "D. Do tòa án quyết định"
+            ]
+        },
+        {
+            "id": "29",
+            "question": "Trường hợp các bên không có thoả thuận, khi hợp đồng được thực hiện, số tiền đặt cọc:",
+            "options": [
+                "A. Phải được trả lại cho bên đặt cọc",
+                "B. Tài sản đặt cọc được giữ lại cho đến khi các bên hoàn thành nghĩa vụ.",
+                "C. Được coi là tiền phạt",
+                "D. Thuộc về bên nhận đặt cọc"
+            ]
+        },
+        {
+            "id": "30",
+            "question": "Theo quy định của BLDS, bên mượn tài sản phải trả lại tài sản khi nào?",
+            "options": [
+                "A. Hết thời hạn hợp đồng.",
+                "B. Khi mục đích mượn đã đạt được.",
+                "C. Hết thời hạn hợp đồng hoặc khi mục đích mượn đã đạt được.",
+                "D. Theo thỏa thuận của các bên."
+            ]
+        },
+        {
+            "id": "31",
+            "question": "Phát biểu nào sau đây đúng?",
+            "options": [
+                "A. Thành viên công ty TNHH luôn phải góp đúng loại tài sản đã cam kết.",
+                "B. Thành viên công ty TNHH hai thành viên trở lên chỉ được góp vốn bằng loại tài sản khác với tài sản đã cam kết khi được sự tán thành của trên 50% số thành viên còn lại.",
+                "C. Thành viên công ty TNHH hai thành viên trở lên chỉ được góp vốn bằng loại tài sản khác với tài sản đã cam kết khi được sự tán thành của ít nhất 50% số thành viên còn lại.",
+                "D. Thành viên công ty TNHH hai thành viên trở lên chỉ được góp vốn bằng loại tài sản khác với tài sản đã cam kết khi được sự tán thành của từ 50% số thành viên công ty trở lên."
+            ]
+        },
+        {
+            "id": "32",
+            "question": "Phát biểu nào sau đây đúng?",
+            "options": [
+                "A. Việc thực hiện nghĩa vụ khi được hoãn vẫn được coi là thực hiện đúng thời hạn.",
+                "B. Biện pháp bảo đảm bằng cầm cố phát sinh hiệu lực đối kháng với bên thứ ba kể từ thời điểm bên nhận cầm cố chiếm giữ tài sản.",
+                "C. Nghĩa vụ được bảo đảm phải là nghĩa vụ hiện có.",
+                "D. Bên bảo lãnh khi đã cam kết bảo lãnh thì phải thực hiện nghĩa vụ bảo lãnh."
+            ]
+        },
+        {
+            "id": "33",
+            "question": "Trong văn bản phân chia di sản, người được hưởng thừa kế có quyền tặng toàn bộ hoặc một phần mà mình được hưởng cho:",
+            "options": [
+                "A. Bất kỳ ai.",
+                "B. Người thừa kế theo pháp luật khác.",
+                "C. Người thừa kế theo di chúc khác.",
+                "D. Không được tặng cho cho bất kỳ ai."
+            ]
+        },
+        {
+            "id": "34",
+            "question": "Phát biểu nào sau đây phù hợp quy định của pháp luật?",
+            "options": [
+                "A. Thỏa thuận luôn là yếu tố ưu tiên hàng đầu trong Bộ luật dân sự.",
+                "B. Người không được quyền hưởng di sản không phải bao giờ cũng không được quyền hưởng di sản.",
+                "C. Theo luật nhà ở 2023, người đặt cọc mua nhà ở xã hội không quá 20% giá trị nhà ở đó.",
+                "D. Thỏa thuận mang thai hộ vì mục đích nhân đạo phải được lập bằng văn bản và phải công chứng, chứng thực."
+            ]
+        },
+        {
+            "id": "35",
+            "question": "Theo quy định của BLDS, điều kiện \"phải được sự đồng ý của người đó nếu họ có năng lực thể hiện ý chí của mình tại thời điểm yêu cầu\" áp dụng đối với việc giám hộ cho đối tượng nào sau đây?",
+            "options": [
+                "A. Người chưa thành niên.",
+                "B. Người mất năng lực hành vi dân sự.",
+                "C. Người có khó khăn trong nhận thức, làm chủ hành vi của mình.",
+                "D. Người bị hạn chế năng lực hành vi dân sự."
+            ]
+        },
+        {
+            "id": "36",
+            "question": "Phát biểu nào sau đây không đúng?",
+            "options": [
+                "A. Không được thực hiện một công việc cũng là một nghĩa vụ.",
+                "B. Bên có nghĩa vụ giao vật đặc định phải giao đúng chất lượng như đã thỏa thuận.",
+                "C. Địa điểm thực hiện nghĩa vụ bất kỳ đâu nếu các bên có thỏa thuận.",
+                "D. Khi các bên có thỏa thuận thì bên có nghĩa vụ phải chịu mọi chi phí về việc giao vật."
+            ]
+        },
+        {
+            "id": "37",
+            "question": "Loại hợp đồng nào sau đây, giá cả và phương thức thanh toán có thể yêu cầu người thứ ba xác định?",
+            "options": [
+                "A. Hợp đồng mua bán tài sản.",
+                "B. Hợp đồng vay tài sản.",
+                "C. Hợp đồng thuê tài sản",
+                "D. Hợp đồng thuê khoán tài sản."
+            ]
+        },
+        {
+            "id": "38",
+            "question": "Bên nhận bảo đảm có quyền truy đòi tài sản khi nào?",
+            "options": [
+                "A. Khi đăng ký biện pháp bảo đảm.",
+                "B. Bên nhận bảo đảm nắm giữ tài sản.",
+                "C. Bên nhận bảo đảm chiếm giữ tài sản.",
+                "D. Tất cả đáp án trên."
+            ]
+        },
+        {
+            "id": "39",
+            "question": "Theo quy định của luật đất đai 2024, người gốc Việt Nam định cư ở nước ngoài được phép nhập cảnh vào Việt Nam:",
+            "options": [
+                "A. Được nhận thừa kế quyền sử dụng đất.",
+                "B. Được nhận thừa kế quyền sử dụng đất ở.",
+                "C. Được nhận quyền sử dụng đất ở trong dự án phát triển nhà ở."
+            ]
+        },
+        {
+            "id": "40",
+            "question": "Theo quy định của Luật doanh nghiệp, loại tài sản nào sau đây có thể được dùng để góp vốn?",
+            "options": [
+                "A. Vàng.",
+                "B. Quyền sử dụng đất.",
+                "C. Ngoại tệ tự do chuyển đổi.",
+                "D. Tất cả đáp án trên."
+            ]
+        },
+        {
+            "id": "41",
+            "question": "Theo quy định của Luật doanh nghiệp, cổ phần của công ty cổ phần có thể được mua bằng:",
+            "options": [
+                "A. Vàng.",
+                "B. Quyền sử dụng đất.",
+                "C. Ngoại tệ tự do chuyển đổi.",
+                "D. Tất cả đáp án trên."
+            ]
+        },
+        {
+            "id": "42",
+            "question": "Cầm giữ tài sản phát sinh từ thời điểm nào?",
+            "options": [
+                "A. Đến hạn theo thỏa thuận, bên cầm giữ chiếm giữ tài sản.",
+                "B. Đến hạn theo thỏa thuận, bên cầm giữ nắm giữ tài sản.",
+                "C. Các bên thỏa thuận, quyền cầm giữ phát sinh hiệu lực đối kháng với bên thứ ba.",
+                "D. Đến hạn thực hiện nghĩa vụ, bên có nghĩa vụ không thực hiện hoặc thực hiện không đúng nghĩa vụ."
+            ]
+        },
+        {
+            "id": "43",
+            "question": "Theo quy định của Bộ luật dân sự, biện pháp bảo đảm nào không phát sinh hiệu lực đối kháng với bên thứ ba?",
+            "options": [
+                "A. Bảo Lãnh.",
+                "B. Thế chấp.",
+                "C. Bảo lưu quyền sở hữu.",
+                "D. Cầm giữ tài sản."
+            ]
+        },
+        {
+            "id": "44",
+            "question": "Hiệu lực đối kháng đối với bên thứ ba không phát sinh trong tình huống nào sau đây?",
+            "options": [
+                "A. Theo thỏa thuận của các bên.",
+                "B. Kể từ thời điểm đăng ký.",
+                "C. Kể từ thời điểm bên nhận bảo đảm nắm giữ tài sản.",
+                "D. Kể từ thời điểm bên nhận bảo đảm chiếm giữ tài sản."
+            ]
+        },
+        {
+            "id": "45",
+            "question": "Đâu không phải là căn cứ chấm dứt quyền cầm giữ tài sản?",
+            "options": [
+                "A. Bên cầm giữ chiếm giữ tài sản của bên có nghĩa vụ.",
+                "B. Tài sản cầm giữ không còn.",
+                "C. Nghĩa vụ đã được thực hiện xong.",
+                "D. Các bên theo thỏa thuận sử dụng biện pháp bảo đảm khác thay thế cho biện pháp cầm giữ."
+            ]
+        },
+        {
+            "id": "46",
+            "question": "Trường hợp, hợp đồng mượn tài sản không quy định thời hạn thì bên mượn tài sản phải trả lại tài sản khi nào?",
+            "options": [
+                "A. Ngay sau khi mục đích mượn đã đạt được.",
+                "B. Khi mục đích mượn đã đạt được.",
+                "C. Khi bên cho mượn có yêu cầu.",
+                "D. Khi bên mượn không còn nhu cầu."
+            ]
+        },
+        {
+            "id": "47",
+            "question": "Ông A có yêu cầu xác nhận cha cho mình. Nhưng ông đã chết vào tháng 6/2024. Trước khi chết, ông có tâm nguyện được xác định cha cho mình. Ai có quyền yêu cầu tòa án xác định để thực hiện tâm nguyện của ông A?",
+            "options": [
+                "A. Tuấn - Bác ruột (anh trai của cha).",
+                "B. Hùng (cậu ruột).",
+                "C. Bất kỳ ai.",
+                "D. Tất cả đều sai."
+            ]
+        },
+        {
+            "id": "48",
+            "question": "A (chồng), B (vợ) sau nhiều năm không có con, dù đã áp dụng đủ các biện pháp hỗ trợ sinh sản, đã được tư vấn về y tế, pháp lý, tâm lý nhưng vẫn không có con. Nay, A và B nhờ C để mang thai hộ. C là ai trong số những người sau đây?",
+            "options": [
+                "A. Con của em gái con của dì.",
+                "B. Em gái của chị dâu bên vợ của A.",
+                "C. Chị dâu của con bác ruột.",
+                "D. Con gái thứ 3 của người mà em gái của người này gọi chú ruột của B bằng anh trai."
+            ]
+        },
+        {
+            "id": "49",
+            "question": "A thế chấp 5 tấn cà phê nhân cho B để bảo đảm khoản vay 4 tỉ đồng. Vì cần tiền nên A đã bán cho C với giá 6 tỉ đồng. C đã thanh toán trước cho A: 3 tỉ đồng, số tiền còn lại sẽ thanh toán sau 15 ngày kể từ ngày C nhận đủ hàng. Khi hợp đồng mua bán giữa A và C đã được giao kết thì tài sản thế chấp lúc này là:",
+            "options": [
+                "A. 5 tấn cà phê nhân.",
+                "B. Quyền yêu cầu C thanh toán số tiền còn lại và 3 tỉ đồng.",
+                "C. 6 tỉ đồng.",
+                "D. Tất cả đáp án đều đúng."
+            ]
+        },
+        {
+            "id": "50",
+            "question": "Phát biểu nào sau đây đúng?",
+            "options": [
+                "A. Người được di tăng không phải thực hiện nghĩa vụ thì sản đất vượt phần được di tăng.",
+                "B. Thời hiệu yêu cầu người thừa kế thực hiện vụ thì sản phẩm người chết đã tái lại ở năm.",
+                "C. Nghĩa vụ được bảo đảm có thể là nghĩa vụ có điều kiện.",
+                "D. Theo Luật công chứng 2014, chi phí công chứng mong muốn trừ số tiền mất đang thu lợi công chứng."
+            ]
+        }
+    ],
+    "answersData": {
+        "1": "A",
+        "2": "D",
+        "3": "D",
+        "4": "B",
+        "5": "D",
+        "6": "D",
+        "7": "D",
+        "8": "D",
+        "9": "A",
+        "10": "C",
+        "11": "B",
+        "12": "D",
+        "13": "C",
+        "14": "C",
+        "15": "D",
+        "16": "A",
+        "17": "C",
+        "18": "A",
+        "19": "A",
+        "20": "C",
+        "21": "A",
+        "22": "C",
+        "23": "A",
+        "24": "A",
+        "25": "C",
+        "26": "B",
+        "27": "A",
+        "28": "A",
+        "29": "C",
+        "30": "A",
+        "31": "B",
+        "32": "D",
+        "33": "B",
+        "34": "D",
+        "35": "C",
+        "36": "B",
+        "37": "C",
+        "38": "D",
+        "39": "D",
+        "40": "D",
+        "41": "D",
+        "42": "D",
+        "43": "A",
+        "44": "A",
+        "45": "A",
+        "46": "A",
+        "47": "B",
+        "48": "D",
+        "49": "B",
+        "50": "C"
+    }
+}

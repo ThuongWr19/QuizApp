@@ -1,0 +1,281 @@
+{
+    "examData": [
+        {
+            "id": "1",
+            "question": "Theo quy định, khi bên được uỷ quyền không có mặt để ký vào Hợp đồng uỷ quyền thì Văn bản Công chứng Hợp đồng uỷ quyền có hiệu lực kể từ khi nào?",
+            "options": [
+                "A. Kể từ thời điểm được công chứng viên của tổ chức hành nghề công chứng mà bên ủy quyền và bên được ủy quyền yêu cầu công chứng ký và đóng dấu của tổ chức hành nghề công chứng đó.",
+                "B. Kể từ thời điểm Công chứng viên của tổ chức hành nghề công chứng bên được uỷ quyền ký và đóng dấu.",
+                "C. Kể từ thời điểm bên cuối cùng ký vào Văn bản uỷ quyền và công chứng viên ký, đóng dấu của tổ chức hành nghề công chứng.",
+                "D. Kể từ thời điểm, công chứng viên của văn phòng công chứng ký và đóng dấu, phát hành văn bản công chứng."
+            ]
+        },
+        {
+            "id": "2",
+            "question": "Bà Nguyễn Thị Dung tìm đến VPCC Tiềm ẩn Nguy cơ, thành phố HP để yêu cầu công chứng Di chúc. Sau khi trao đổi với bà Dung, công chứng viên Lương Đình Bái yêu cầu bà phải có người làm chứng. Theo anh chị, trường hợp bà Dung phải có người làm chứng thuộc trường hợp nào sau đây? Chọn đáp án đúng nhất.",
+            "options": [
+                "A. Không đọc được",
+                "B. Không ký được.",
+                "C. Không điểm chỉ được.",
+                "D. Tất cả trường hợp trên."
+            ]
+        },
+        {
+            "id": "3",
+            "question": "Theo quy định, người nào sau đây được làm chứng cho bà Dung (biết rằng họ không được thừa kế theo di chúc, không có quyền, nghĩa vụ liên quan đến nội dung di chúc)?",
+            "options": [
+                "A. Người mà cháu nội của bà Dung gọi bằng chú ruột.",
+                "B. Người mà chồng bà Dung thường gọi bằng cô nội.",
+                "C. Người mà mẹ của bà Dung gọi bằng bà di ruột.",
+                "D. Tất cả những người trên đều phù hợp để làm chứng cho bà Dung."
+            ]
+        },
+        {
+            "id": "4",
+            "question": "Sau khi đến Văn phòng Công chứng Tiềm ẩn Nguy cơ, thành phố HP, công chứng viên Tuấn được phân công công chứng di chúc cho bà Dung. Công chứng viên Tuấn không được công chứng di chúc cho bà Dung (biết rằng CCV Tuấn không được thừa kế theo di chúc, không có quyền, nghĩa vụ liên quan đến nội dung di chúc) trong trường hợp nào sau đây?",
+            "options": [
+                "A. CCV Tuấn có vợ gọi bà Dung bằng dì ruột.",
+                "B. Mẹ của CCV Tuấn là chị em cô, cậu ruột của bà Dung.",
+                "C. Con trai của CCV Tuấn gọi bà Dung là bà mà ông nội của mình gọi bằng chị ruột.",
+                "D. CCV Tuấn có Hằng, con gái bà Dung, là bạn thân từ nhỏ."
+            ]
+        },
+        {
+            "id": "5",
+            "question": "Theo quy định của pháp luật, loại giao dịch nào sau đây, quyền sở hữu được xác lập kể từ thời điểm bên kia nhận tài sản:",
+            "options": [
+                "A. Hợp đồng vay.",
+                "B. Hợp đồng mua bán nhà ở giữa cá nhân với cá nhân.",
+                "C. Hợp đồng tặng cho tài sản.",
+                "D. Hợp đồng chuyển nhượng quyền sử dụng đất."
+            ]
+        },
+        {
+            "id": "6",
+            "question": "Theo quy định của BLDS, loại giao dịch nào sau đây không làm \"chuyển quyền sở hữu\" của chủ sở hữu cho người khác?",
+            "options": [
+                "A. Hợp đồng vay tài sản.",
+                "B. Hợp đồng mượn tài sản.",
+                "C. Hợp đồng mua bán nhà ở giữa cá nhân với cá nhân",
+                "D. Hợp đồng tặng cho tài sản."
+            ]
+        },
+        {
+            "id": "7",
+            "question": "Ông Tuấn và bà Huệ là vợ chồng hợp pháp. Ông Tuấn, bà Huệ tạo lập được một số tài sản, trong đó có thửa đất 500m2, toạ lạc tại Khu phố 5, thành phố HC (tài sản chung của vợ chồng). Ông Tuấn hiện tại đang là chủ tịch Hội đồng Thành viên công ty Tuấn Phát (có 3 thành viên). Được biết, trước khi thành lập Công ty, 3 thành viên cam kết góp vốn: Ông Tuấn góp vốn bằng quyền sử dụng đất. Các bên định giá thửa đất là 3 tỉ đồng. Ông Thành góp bằng tiền mặt VNĐ 1 tỉ đồng, ông Thiện góp bằng tiền 2 tỉ đồng. Là công chứng viên, anh chị yêu cầu cung cấp những loại giấy tờ nào bắt buộc phải có đối với ông Tuấn? (chọn đáp án đúng nhất).",
+            "options": [
+                "A. Giấy chứng nhận đăng ký kết hôn; giấy tờ tuỳ thân; giấy xác nhận nơi cư trú; giấy chứng nhận quyền sử dụng đất;",
+                "B. Giấy chứng nhận đăng ký kết hôn; giấy tờ tuỳ thân; giấy chứng nhận quyền sử dụng đất; văn bản đồng ý của bà Huệ.",
+                "C. Giấy chứng nhận đăng ký kết hôn; giấy tờ tuỳ thân; giấy chứng nhận quyền sử dụng đất; văn bản thoả thuận với bà Huệ về việc đồng ý đưa thửa đất vào để góp vốn.",
+                "D. Giấy tờ tuỳ thân; giấy chứng nhận quyền sử dụng đất; văn bản thoả thuận với bà Huệ về việc đồng ý đưa thửa đất vào để góp vốn; giấy tờ xác nhận nơi cư trú."
+            ]
+        },
+        {
+            "id": "8",
+            "question": "Bổ sung thông tin tại câu 7: Khi ông Tuấn là chủ tịch Hội đồng Thành viên thì nghĩa vụ phát sinh từ hoạt động kinh doanh dẫn đến thua lỗ (nếu có), theo quy định của pháp luật, đó là nghĩa vụ:",
+            "options": [
+                "A. Nghĩa vụ riêng của ông Tuấn.",
+                "B. Nghĩa vụ chung của vợ chồng.",
+                "C. Nghĩa vụ chung hay riêng do vợ chồng thoả thuận.",
+                "D. Nghĩa vụ khác do Luật định."
+            ]
+        },
+        {
+            "id": "9",
+            "question": "Điều chỉnh thông tin về nguồn gốc tài sản: Sau khi kiểm tra thông tin, được biết, thửa đất đưa vào góp vốn, ông Tuấn được chị gái tặng cho trước đó 2 năm. Theo quy định, lợi nhuận thu được từ hoạt động kinh doanh của công ty là tài sản:",
+            "options": [
+                "A. Tài sản chung của vợ chồng nếu vợ chồng không có thoả thuận khác.",
+                "B. Luôn là tài sản chung của vợ chồng.",
+                "C. Tài sản riêng của ông Tuấn.",
+                "D. Tài sản của tất cả thành viên gia đình ông Tuấn."
+            ]
+        },
+        {
+            "id": "10",
+            "question": "Trở lại thông tin ở câu 7: Sau khi kinh doanh một thời gian, các thành viên hoàn tất thủ tục giải thể. Lúc này thửa đất có trị giá 10 tỉ. Đâu là tài sản chung của vợ chồng trong trường hợp này?",
+            "options": [
+                "A. Toàn bộ số tiền có được từ thửa đất (10 tỉ)",
+                "B. Giá trị ban đầu của thửa đất (3 tỉ đồng).",
+                "C. Số tiền chênh lệch (sau khi trừ đi giá trị ban đầu): 7 tỉ đồng.",
+                "D. Tất cả đều là tài sản chung."
+            ]
+        },
+        {
+            "id": "11",
+            "question": "Theo thông tin tại câu 9, ông Tuấn quyết định không góp vốn mà chuyển nhượng thửa đất này để mua (nhận chuyển nhượng) thửa đất khác vừa ổn định cuộc sống, vừa có số tiền cho con gái học đại học tại TPHCM. Hỏi: Việc chuyển nhượng tài sản này như thế nào thì phù hợp quy định của pháp luật:",
+            "options": [
+                "A. Phải được sự đồng ý bằng văn bản riêng của bà Huệ.",
+                "B. Không cần sự đồng ý của bà Huệ.",
+                "C. Bà Huệ và ông Tuấn cùng thực hiện việc chuyển nhượng (bên chuyển nhượng) thửa đất này.",
+                "D. Bà Huệ mới là chủ thể của giao dịch."
+            ]
+        },
+        {
+            "id": "12",
+            "question": "Phát biểu nào sau đây đúng?",
+            "options": [
+                "A. Tài sản riêng của vợ/chồng, người kia có thể quản lý.",
+                "B. Hoạt động kinh doanh bất động sản phải thành lập doanh nghiệp.",
+                "C. Trong một toà nhà chung cư (100 căn hộ), cá nhân người nước ngoài sở hữu không quá 250 căn.",
+                "D. Mục đích của việc góp vốn bằng quyền sử dụng đất là để tạo thành vốn điều lệ của doanh nghiệp."
+            ]
+        },
+        {
+            "id": "13",
+            "question": "Ông A (bên thuê mua) và bên B (bên cho thuê mua, đơn vị kinh doanh bất động sản) giao kết Hợp đồng thuê mua nhà ở, giá thuê mua: 3.500.000.000đ, thời hạn thuê mua 5 năm tính từ ngày 01.9.2025. Các bên dự kiến đưa vào Hợp đồng các nội dung sau đây. Là Công chứng viên, anh chị đồng ý ghi nhận nội dung thoả thuận nào sau đây (lựa chọn đáp án đúng nhất)?",
+            "options": [
+                "A. Bên A thanh toán trước cho bên B: 2.000.000.000đ, số tiền còn lại bên A trả dần hàng tháng.",
+                "B. Bên A thanh toán trước cho bên B: 1.500.000.000đ, số tiền còn lại được tính thành tiền thuê nhà để trả hàng tháng cho bên B trong thời gian thuê mua.",
+                "C. Bên A thanh toán trước cho bên B: 1.500.000.000đ, số tiền còn lại bên A sẽ trả một lần vào ngày hết hạn Hợp đồng (31/8/2030) cho bên B.",
+                "D. Bên A thanh toán trước cho bên B: 2.500.000.000đ, số tiền còn lại được tính thành tiền thuê nhà để trả hàng tháng cho bên B trong một thời hạn nhất định do các bên thỏa thuận."
+            ]
+        },
+        {
+            "id": "14",
+            "question": "13/01/2026, ông Trần Đạo Minh ký kết Hợp đồng thế chấp (quyền sử dụng đất diện tích 300m2, toạ lạc tại số 02 Hàm Nghi, phường Bến Nam, thành phố H) với Ngân hàng SK để bảo đảm khoản vay 5 tỉ đồng. Ngày 18/3/2026, ông Minh và ông Bành Kiện Phong tìm đến VPCC Thanh Ba để ký kết Hợp đồng cho thuê quyền sử dụng đất nêu trên. Khi gặp CCV để trình hồ sơ, liên quan đến tài sản cho thuê, ông Minh chỉ xuất trình được bản sao giấy chứng nhận đối với thửa đất nêu trên. Lựa chọn đáp án đúng nhất.",
+            "options": [
+                "A. Việc xuất trình bản sao giấy chứng nhận của ông Minh trong trường hợp này là phù hợp.",
+                "B. Trong trường hợp này ông Minh phải xuất trình bản chính giấy chứng nhận.",
+                "C. Ngoài bản chính giấy chứng nhận, ông Minh phải xuất trình văn bản đồng ý của Ngân hàng SK để ông Minh cho ông Kiện Phong thuê.",
+                "D. Ngoài bản sao giấy chứng nhận đối với thửa đất cho thuê, ông Minh còn phải trình chứng cứ chứng minh đã thông báo cho ngân hàng SK biết về việc cho thuê."
+            ]
+        },
+        {
+            "id": "15",
+            "question": "Khi có yêu cầu của ông Minh về việc giao bản chính giấy chứng nhận phục vụ cho việc ký Hợp đồng thuê quyền sử dụng đất, ứng xử của ngân hàng SK trong tình huống nào sau đây thì phù hợp với quy định của pháp luật? Lựa chọn đáp án đúng nhất.",
+            "options": [
+                "A. Vì chưa được sự đồng ý của Ngân hàng SK nên Ngân hàng SK không có trách nhiệm phải giao bản chính giấy chứng nhận liên quan đến thửa đất đang thế chấp.",
+                "B. Ngân hàng SK phải giao giấy chứng nhận để ông Minh hoàn tất thủ tục cho thuê thửa đất nêu trên không phụ thuộc có sự đồng ý hay không.",
+                "C. Vì chưa được sự đồng ý của Ngân hàng SK nên Ngân hàng SK không có trách nhiệm phải giao bản chính giấy chứng nhận liên quan đến thửa đất đang thế chấp.",
+                "D. Việc từ chối cung cấp bản chính trong trường hợp này của ngân hàng SK là phù hợp quy định của pháp luật."
+            ]
+        },
+        {
+            "id": "16",
+            "question": "Sử dụng dữ liệu tại câu 14: Trường hợp ông Minh chết thì:",
+            "options": [
+                "A. Ngân hàng SK được truy đòi tài sản đến cùng.",
+                "B. Quyền và nghĩa vụ giữa ông Minh với ngân hàng SK chấm dứt tại thời điểm ông Minh chết.",
+                "C. Ngân hàng SK có quyền truy đòi tài sản và được thanh toán theo thứ tự ưu tiên số 1 mà các bên đã thoả thuận trong Hợp đồng thế chấp.",
+                "D. Ngân hàng SK có quyền truy đòi tài sản và được thanh toán theo thứ tự mà pháp luật đã quy định."
+            ]
+        },
+        {
+            "id": "17",
+            "question": "Theo quy định, trường hợp cầm cố tài sản, bên nhận cầm cố được phép giữ tài sản cầm cố ở đâu?",
+            "options": [
+                "A. Bất kỳ nơi nào mình chọn.",
+                "B. Nơi tài sản được đăng ký.",
+                "C. Nơi cư trú của bên nhận cầm cố.",
+                "D. Nơi mà sau này bên nhận cầm cố xử lý tài sản cầm cố."
+            ]
+        },
+        {
+            "id": "18",
+            "question": "Phát biểu nào sau đây phù hợp quy định của pháp luật?",
+            "options": [
+                "A. Việc thế chấp bằng quyền đòi nợ không cần có sự đồng ý của người có nghĩa vụ nhưng người này phải được bên nhận thế chấp thông báo để biết.",
+                "B. Theo quy định, trong mọi trường hợp, mọi thời điểm, bên cầm cố chỉ được bán tài sản cầm cố khi có sự đồng ý của bên nhận cầm cố.",
+                "C. Bên nhận bảo đảm chỉ được xử lý tài sản bảo đảm khi đã thông báo cho bên bảo đảm biết trước 15 ngày làm việc.",
+                "D. Hợp đồng mua bán tài sản là căn cứ để cơ quan có thẩm quyền thực hiện thủ tục chuyển quyền sở hữu cho người nhận chuyển giao khi tài sản bảo đảm đã được xử lý và được chuyển giao quyền sở hữu."
+            ]
+        },
+        {
+            "id": "19",
+            "question": "Hãy chọn đáp án đúng nhất.",
+            "options": [
+                "A. (không có nội dung)",
+                "B. (không có nội dung)",
+                "C. (không có nội dung)",
+                "D. (không có nội dung)"
+            ]
+        },
+        {
+            "id": "20",
+            "question": "Hãy chọn đáp án đúng nhất.",
+            "options": [
+                "A. (không có nội dung)",
+                "B. (không có nội dung)",
+                "C. (không có nội dung)",
+                "D. (không có nội dung)"
+            ]
+        },
+        {
+            "id": "21",
+            "question": "Hãy chọn đáp án đúng nhất.",
+            "options": [
+                "A. (không có nội dung)",
+                "B. (không có nội dung)",
+                "C. (không có nội dung)",
+                "D. (không có nội dung)"
+            ]
+        },
+        {
+            "id": "22",
+            "question": "Hãy chọn đáp án đúng nhất.",
+            "options": [
+                "A. (không có nội dung)",
+                "B. (không có nội dung)",
+                "C. (không có nội dung)",
+                "D. (không có nội dung)"
+            ]
+        },
+        {
+            "id": "23",
+            "question": "A chuyển nhượng cho B thửa đất, là CCV anh chị không đồng ý đưa nội dung thỏa thuận nào sau đây vào hợp đồng chuyển nhượng?",
+            "options": [
+                "A. Phương tiện thanh toán bằng tiền mặt VND.",
+                "B. Bên A có nghĩa vụ bảo quản thửa đất trong thời gian chưa bàn giao cho bên B.",
+                "C. Bên B không phải trả lãi trong trường hợp chậm thanh toán theo thời hạn đã thỏa thuận.",
+                "D. Bên B chịu trách nhiệm nộp các khoản thuế, phí theo quy định của pháp luật."
+            ]
+        },
+        {
+            "id": "24",
+            "question": "A và B ký hợp đồng thuê khoán gia súc, là CCV, anh chị không đồng ý nội dung thỏa thuận nào sau đây?",
+            "options": [
+                "A. Bên thuê khoán được hưởng ½ gia súc được sinh ra.",
+                "B. Bên cho thuê khoán không được chấm dứt hợp đồng thuê khoán trong mọi trường hợp.",
+                "C. Bên thuê khoán chịu thiệt hại 3/4 gia súc do sự kiện bất khả kháng.",
+                "D. Bên thuê khoán phải trả đủ tiền thuê khoán cho dù không khai thác công dụng tài sản thuê khoán."
+            ]
+        },
+        {
+            "id": "25",
+            "question": "Ai không phải là \"người sử dụng đất\" theo quy định của luật đất đai?",
+            "options": [
+                "A. Cá nhân nước ngoài.",
+                "B. Cá nhân, tổ chức nước ngoài.",
+                "C. Cá nhân, doanh nghiệp có vốn đầu tư nước ngoài.",
+                "D. Cá nhân, người Việt Nam định cư ở nước ngoài."
+            ]
+        }
+    ],
+    "answersData": {
+        "1": "A",
+        "2": "A",
+        "3": "C",
+        "4": "C",
+        "5": "A",
+        "6": "B",
+        "7": "C",
+        "8": "B",
+        "9": "A",
+        "10": "A",
+        "11": "B",
+        "12": "A",
+        "13": "C",
+        "14": "A",
+        "15": "B",
+        "16": "D",
+        "17": "A",
+        "18": "D",
+        "19": "A",
+        "20": "D",
+        "21": "D",
+        "22": "C",
+        "23": "C",
+        "24": "B",
+        "25": "A"
+    }
+}
