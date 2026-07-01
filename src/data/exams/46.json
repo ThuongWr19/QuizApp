@@ -182,42 +182,42 @@
         },
         {
             "id": "19",
-            "question": "Hãy chọn đáp án đúng nhất.",
+            "question": "Khi tài sản thế chấp đang chờ xử lý, phát biểu nào sau đây đúng? (Lựa chọn đáng án đúng nhất)",
             "options": [
-                "A. (không có nội dung)",
-                "B. (không có nội dung)",
-                "C. (không có nội dung)",
-                "D. (không có nội dung)"
+                "A. Bên thế chấp chỉ được khai thác hoa lợi, lợi tức theo đúng tính năng của tài sản bảo đảm khi được sự đồng ý của bên nhận thế chấp.",
+                "B. Tài sản thế chấp là tài sản thuộc quyền sở hữu của bên thế chấp nên bên thế chấp có quyền khai thác hoa lợi, lợi tức mà không cần sự đồng ý của bên nhận thế chấp.",
+                "C. Bên thế chấp có quyền uỷ quyền cho người khác khai thác hoa lợi, lợi tức theo đúng tính năng của tài sản bảo đảm theo quy định của pháp luật.",
+                "D. Tất cả đáp án trên đều không phù hợp quy định của pháp luật."
             ]
         },
         {
             "id": "20",
-            "question": "Hãy chọn đáp án đúng nhất.",
+            "question": "Ông A tìm đến VPCC Gia Đạt yêu cầu công chứng di chúc. Ông A trình 2 giấy chứng nhận quyền sử dụng đất yêu cầu công chứng với nội dung: Để lại 1 thửa đất trong hai thửa nói trên làm nơi thờ cúng. Ông A muốn chứng minh rằng ông có hơn 1 tài sản. Trong tình huống này, xử lý của công chứng viên như thế nào thì phù hợp quy định của pháp luật?",
             "options": [
-                "A. (không có nội dung)",
-                "B. (không có nội dung)",
-                "C. (không có nội dung)",
-                "D. (không có nội dung)"
+                "A. Yêu cầu ông A xuất trình các giấy tờ theo quy định và thực hiện việc công chứng di chúc theo thủ tục thông thường",
+                "B. Từ chối công chứng di chúc vì lý do: việc ông A để lại toàn bộ thửa đất nói trên dùng vào việc thờ cúng là không đúng quy định của pháp luật.",
+                "C. Giải thích để ông A hiểu rõ, yêu cầu của ông A không phù hợp quy định của pháp luật và yêu cầu ông A chỉ để lại 1 phần di sản dùng vào việc thờ cúng trong thửa đất nói trên. ",
+                "D. Ứng xử của công chứng viên trong các trường hợp trên đều không phù hợp quy định của pháp luật."
             ]
         },
         {
             "id": "21",
-            "question": "Hãy chọn đáp án đúng nhất.",
+            "question": "Biện pháp bảo đảm phát sinh hiệu lực đối kháng với bên thứ ba khi nào?",
             "options": [
-                "A. (không có nội dung)",
-                "B. (không có nội dung)",
-                "C. (không có nội dung)",
-                "D. (không có nội dung)"
+                "A. Khi đăng ký biện pháp bảo đảm",
+                "B. Khi bên nhận bảo đảm nẵm giữ tài sản.",
+                "C. Khi bên nhận bảo đảm chiếm giữ tài sản.",
+                "D. Cả 3 đáp án trên."
             ]
         },
         {
             "id": "22",
-            "question": "Hãy chọn đáp án đúng nhất.",
+            "question": "Chủ sở hữu không có quyền đòi lại tài sản trong trường hợp nào?",
             "options": [
-                "A. (không có nội dung)",
-                "B. (không có nội dung)",
-                "C. (không có nội dung)",
-                "D. (không có nội dung)"
+                "A. Tài sản đã được chuyển giao cho người khác.",
+                "B. Tài sản đã tiêu dùng, tiêu hủy.",
+                "C. Từ sự chiếm hữu của người có quyền khác đối với tài sản đó.",
+                "D. Tài sản đang được người khác khai thác công dụng, hưởng hoa lợi lợi tức."
             ]
         },
         {
